@@ -1,0 +1,2196 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>De Marchi × TGT — Menus do Futuro 4: Oportunidades de Ativação</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo+Black&family=Poppins:wght@300;400;500;600;700;800&family=Caveat+Brush&family=Kalam:wght@700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    /* Paleta DeMarchi oficial */
+    --dm-navy:#303366;
+    --dm-yellow:#F2A10E;
+    --dm-yellow-vivid:#FFCD00;
+    --dm-red:#BC2D25;
+    --dm-red-vivid:#D52D0D;
+    --dm-green:#006F3C;
+    --dm-green-vivid:#06B15E;
+    --dm-blue:#024FCD;
+    --dm-purple:#7B04DC;
+    --dm-lilac:#D8BEEE;
+    --dm-orange:#FF7900;
+    --dm-lime:#D2ED05;
+    --dm-cream:#F7F3F0;
+    --dm-ink:#202124;
+    /* Assinatura */
+    --tgt-red:#D52D0D;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:'Poppins',sans-serif;
+    background:var(--dm-cream);
+    color:var(--dm-navy);
+    line-height:1.55;
+    overflow-x:hidden;
+  }
+  .heavy{font-family:'Archivo Black','Anton',sans-serif;letter-spacing:-.01em}
+  .script{font-family:'Caveat Brush','Kalam',cursive;font-weight:400}
+  .container{max-width:1280px;margin:0 auto;padding:0 48px}
+
+  /* ============ HERO ============ */
+  .hero{
+    position:relative;
+    min-height:100vh;
+    background:var(--dm-navy);
+    color:#fff;
+    overflow:hidden;
+    display:flex;
+    align-items:center;
+  }
+  .hero::before{
+    content:"";
+    position:absolute;inset:0;
+    background:
+      radial-gradient(circle at 15% 20%, rgba(255,205,0,.18), transparent 40%),
+      radial-gradient(circle at 85% 80%, rgba(212,45,13,.22), transparent 45%),
+      radial-gradient(circle at 50% 50%, rgba(123,4,220,.10), transparent 55%);
+    pointer-events:none;
+  }
+  .hero::after{
+    content:"";
+    position:absolute;inset:0;
+    background-image:
+      linear-gradient(rgba(255,255,255,.04) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,255,255,.04) 1px, transparent 1px);
+    background-size:80px 80px;
+    pointer-events:none;
+    mask-image:radial-gradient(circle at center, black 30%, transparent 75%);
+  }
+  .squiggle{
+    position:absolute;
+    z-index:1;
+    opacity:.35;
+    pointer-events:none;
+  }
+  .squiggle.s1{top:-40px;right:-80px;width:520px;color:var(--dm-blue)}
+  .squiggle.s2{bottom:-80px;left:-60px;width:600px;color:var(--dm-purple)}
+  .hero .container{position:relative;z-index:2}
+  .badge-row{
+    display:flex;
+    gap:16px;
+    align-items:center;
+    flex-wrap:wrap;
+    margin-bottom:48px;
+  }
+  .partner-mark{
+    display:inline-flex;
+    align-items:center;
+    gap:12px;
+    padding:10px 18px;
+    border:1.5px solid rgba(255,255,255,.25);
+    border-radius:100px;
+    backdrop-filter:blur(8px);
+    background:rgba(255,255,255,.05);
+    font-size:11px;
+    font-weight:600;
+    letter-spacing:.18em;
+    text-transform:uppercase;
+    color:#fff;
+  }
+  .pulse-dot{
+    width:8px;height:8px;border-radius:50%;
+    background:var(--dm-yellow-vivid);
+    box-shadow:0 0 0 0 rgba(255,205,0,.6);
+    animation:pulse 2s infinite;
+  }
+  @keyframes pulse{
+    0%{box-shadow:0 0 0 0 rgba(255,205,0,.6)}
+    70%{box-shadow:0 0 0 14px rgba(255,205,0,0)}
+    100%{box-shadow:0 0 0 0 rgba(255,205,0,0)}
+  }
+  .eyebrow{
+    font-size:13px;
+    letter-spacing:.32em;
+    text-transform:uppercase;
+    color:var(--dm-yellow-vivid);
+    font-weight:600;
+    margin-bottom:24px;
+  }
+  .hero h1{
+    font-family:'Archivo Black',sans-serif;
+    font-size:clamp(52px,8.5vw,128px);
+    line-height:.92;
+    letter-spacing:-.025em;
+    margin-bottom:32px;
+    text-transform:uppercase;
+  }
+  .hero h1 .accent{
+    font-family:'Caveat Brush',cursive;
+    color:var(--dm-yellow-vivid);
+    text-transform:none;
+    font-weight:400;
+    display:inline-block;
+    transform:rotate(-3deg);
+    margin-left:8px;
+  }
+  .hero h1 .red-stroke{
+    position:relative;
+    display:inline-block;
+  }
+  .hero h1 .red-stroke::after{
+    content:"";
+    position:absolute;
+    left:0;right:0;
+    bottom:6%;
+    height:18%;
+    background:var(--dm-red-vivid);
+    z-index:-1;
+    transform:skewX(-12deg);
+  }
+  .hero-lead{
+    font-size:clamp(17px,1.4vw,21px);
+    max-width:720px;
+    color:rgba(255,255,255,.85);
+    font-weight:300;
+    margin-bottom:48px;
+  }
+  .hero-lead strong{font-weight:600;color:#fff}
+  .hero-meta{
+    display:flex;
+    gap:48px;
+    flex-wrap:wrap;
+    padding-top:32px;
+    border-top:1px solid rgba(255,255,255,.15);
+  }
+  .hero-meta div{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.55)}
+  .hero-meta strong{display:block;font-size:14px;letter-spacing:.04em;text-transform:none;color:#fff;font-weight:600;margin-top:4px}
+
+  /* ============ SECTION HELPERS ============ */
+  section{padding:120px 0;position:relative}
+  .section-eyebrow{
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    font-size:12px;
+    letter-spacing:.3em;
+    text-transform:uppercase;
+    font-weight:700;
+    color:var(--dm-red);
+    margin-bottom:20px;
+  }
+  .section-eyebrow::before{
+    content:"";
+    width:32px;height:2px;background:var(--dm-red);
+  }
+  .section-title{
+    font-family:'Archivo Black',sans-serif;
+    font-size:clamp(38px,5vw,72px);
+    line-height:.95;
+    letter-spacing:-.02em;
+    margin-bottom:32px;
+    color:var(--dm-navy);
+  }
+  .section-title .script{
+    font-family:'Caveat Brush',cursive;
+    color:var(--dm-yellow);
+    font-weight:400;
+    display:inline-block;
+    transform:rotate(-2deg);
+  }
+  .section-title .green{color:var(--dm-green)}
+  .section-lead{
+    font-size:18px;
+    max-width:780px;
+    color:#444;
+    margin-bottom:64px;
+  }
+
+  /* ============ CENÁRIO ============ */
+  .cenario{
+    background:var(--dm-cream);
+    position:relative;
+  }
+  .cenario-grid{
+    display:grid;
+    grid-template-columns:1.2fr 1fr;
+    gap:80px;
+    align-items:start;
+  }
+  .pull-quote{
+    background:var(--dm-yellow-vivid);
+    padding:48px 40px;
+    border-radius:24px;
+    position:relative;
+    transform:rotate(-1deg);
+    box-shadow:8px 8px 0 var(--dm-navy);
+  }
+  .pull-quote .mark{
+    font-family:'Archivo Black',sans-serif;
+    font-size:96px;
+    line-height:.5;
+    color:var(--dm-navy);
+    opacity:.18;
+    position:absolute;
+    top:24px;left:24px;
+  }
+  .pull-quote p{
+    font-size:22px;
+    line-height:1.35;
+    font-weight:600;
+    color:var(--dm-navy);
+    position:relative;
+    z-index:1;
+  }
+  .pull-quote cite{
+    display:block;
+    margin-top:24px;
+    font-size:13px;
+    letter-spacing:.15em;
+    text-transform:uppercase;
+    font-style:normal;
+    color:var(--dm-red);
+    font-weight:700;
+  }
+  .stats-row{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:24px;
+    margin-top:80px;
+  }
+  .stat{
+    background:#fff;
+    padding:32px;
+    border-radius:16px;
+    border-top:6px solid var(--dm-green);
+  }
+  .stat:nth-child(2){border-top-color:var(--dm-red)}
+  .stat:nth-child(3){border-top-color:var(--dm-blue)}
+  .stat .num{
+    font-family:'Archivo Black',sans-serif;
+    font-size:56px;
+    line-height:1;
+    color:var(--dm-navy);
+    margin-bottom:8px;
+  }
+  .stat .label{font-size:14px;color:#555;line-height:1.45}
+
+  /* ============ BU MAP ============ */
+  .bu-section{background:#fff}
+  .bu-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:24px;
+    margin-top:32px;
+  }
+  .bu-card{
+    padding:32px 28px;
+    border-radius:18px;
+    color:#fff;
+    position:relative;
+    overflow:hidden;
+    min-height:280px;
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+    transition:transform .35s ease;
+  }
+  .bu-card:hover{transform:translateY(-6px)}
+  .bu-card .num{
+    font-family:'Archivo Black',sans-serif;
+    font-size:64px;
+    line-height:1;
+    opacity:.25;
+  }
+  .bu-card h4{
+    font-family:'Archivo Black',sans-serif;
+    font-size:24px;
+    line-height:1.05;
+    margin-bottom:12px;
+    text-transform:uppercase;
+    letter-spacing:-.01em;
+  }
+  .bu-card p{font-size:14px;line-height:1.5;opacity:.92}
+  .bu-card ul{
+    list-style:none;
+    margin-top:12px;
+    font-size:12px;
+    letter-spacing:.04em;
+  }
+  .bu-card ul li{
+    padding:4px 0;
+    border-top:1px solid rgba(255,255,255,.18);
+  }
+  .bu-card ul li:first-child{border-top:none}
+  .bu1{background:var(--dm-navy)}
+  .bu2{background:var(--dm-red)}
+  .bu3{background:var(--dm-green)}
+  .bu4{background:var(--dm-blue)}
+  .bu5{background:var(--dm-purple)}
+  .bu6{background:var(--dm-orange)}
+
+  /* ============ TRENDS (4 PILARES) ============ */
+  .trends{
+    background:var(--dm-navy);
+    color:#fff;
+    position:relative;
+    overflow:hidden;
+  }
+  .trends::before{
+    content:"";position:absolute;
+    inset:0;
+    background:
+      radial-gradient(circle at 80% 20%, rgba(255,205,0,.08), transparent 40%),
+      radial-gradient(circle at 20% 80%, rgba(212,45,13,.10), transparent 45%);
+  }
+  .trends .container{position:relative;z-index:1}
+  .trends .section-title{color:#fff}
+  .trends .section-eyebrow{color:var(--dm-yellow-vivid)}
+  .trends .section-eyebrow::before{background:var(--dm-yellow-vivid)}
+  .trends .section-lead{color:rgba(255,255,255,.75)}
+
+  .trend-block{
+    border-top:2px solid rgba(255,255,255,.15);
+    padding:60px 0;
+    display:grid;
+    grid-template-columns:280px 1fr;
+    gap:60px;
+    align-items:start;
+  }
+  .trend-block:first-of-type{border-top:none;padding-top:32px}
+  .trend-num{
+    font-family:'Archivo Black',sans-serif;
+    font-size:128px;
+    line-height:1;
+    -webkit-text-stroke:2px #fff;
+    color:transparent;
+    letter-spacing:-.04em;
+  }
+  .trend-head h3{
+    font-family:'Archivo Black',sans-serif;
+    font-size:42px;
+    line-height:.95;
+    margin-bottom:16px;
+    text-transform:uppercase;
+  }
+  .trend-tag{
+    display:inline-block;
+    padding:6px 14px;
+    border-radius:100px;
+    font-size:11px;
+    font-weight:700;
+    letter-spacing:.15em;
+    text-transform:uppercase;
+    margin-bottom:20px;
+  }
+  .tag-pink{background:#FF3D8A;color:#fff}
+  .tag-orange{background:var(--dm-orange);color:#fff}
+  .tag-purple{background:var(--dm-purple);color:#fff}
+  .tag-green{background:var(--dm-green-vivid);color:#fff}
+  .trend-body{
+    font-size:16px;
+    line-height:1.65;
+    color:rgba(255,255,255,.85);
+    margin-bottom:32px;
+  }
+  .trend-body strong{color:#fff}
+
+  .activations{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:16px;
+    margin-top:24px;
+  }
+  .activation{
+    background:rgba(255,255,255,.06);
+    border:1px solid rgba(255,255,255,.12);
+    padding:20px 22px;
+    border-radius:14px;
+    transition:all .3s ease;
+  }
+  .activation:hover{
+    background:rgba(255,255,255,.1);
+    border-color:rgba(255,205,0,.4);
+  }
+  .activation .label{
+    font-size:10px;
+    letter-spacing:.2em;
+    text-transform:uppercase;
+    color:var(--dm-yellow-vivid);
+    font-weight:700;
+    margin-bottom:8px;
+  }
+  .activation h5{
+    font-size:15px;
+    line-height:1.3;
+    margin-bottom:8px;
+    font-weight:700;
+    color:#fff;
+  }
+  .activation p{
+    font-size:13px;
+    line-height:1.5;
+    color:rgba(255,255,255,.75);
+  }
+  .activation .bu-tag{
+    display:inline-block;
+    margin-top:10px;
+    font-size:10px;
+    letter-spacing:.1em;
+    color:rgba(255,255,255,.55);
+    text-transform:uppercase;
+  }
+
+  /* ============ CALENDÁRIO EDITORIAL ============ */
+  .calendar{background:var(--dm-cream)}
+  .pillar-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+    margin-top:48px;
+  }
+  .pillar{
+    background:#fff;
+    padding:32px 24px;
+    border-radius:18px;
+    border-bottom:8px solid var(--dm-yellow);
+    position:relative;
+  }
+  .pillar:nth-child(2){border-bottom-color:var(--dm-red)}
+  .pillar:nth-child(3){border-bottom-color:var(--dm-green)}
+  .pillar:nth-child(4){border-bottom-color:var(--dm-blue)}
+  .pillar-icon{
+    width:48px;height:48px;
+    background:var(--dm-navy);
+    color:#fff;
+    border-radius:12px;
+    display:flex;align-items:center;justify-content:center;
+    font-family:'Archivo Black',sans-serif;
+    font-size:22px;
+    margin-bottom:20px;
+  }
+  .pillar h5{
+    font-family:'Archivo Black',sans-serif;
+    font-size:18px;
+    text-transform:uppercase;
+    margin-bottom:10px;
+    color:var(--dm-navy);
+    line-height:1.1;
+  }
+  .pillar .pct{
+    font-size:12px;
+    font-weight:700;
+    color:var(--dm-red);
+    letter-spacing:.1em;
+    margin-bottom:14px;
+  }
+  .pillar p{font-size:13px;line-height:1.55;color:#555}
+  .pillar ul{list-style:none;margin-top:14px}
+  .pillar ul li{
+    font-size:12px;
+    padding:6px 0;
+    border-top:1px dashed #ddd;
+    color:#666;
+    line-height:1.4;
+  }
+
+  /* ============ DUAS CONTAS ============ */
+  .duas-contas{
+    background:#fff;
+    position:relative;
+  }
+  .conta-split{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:0;
+    margin-top:48px;
+    border-radius:24px;
+    overflow:hidden;
+    box-shadow:0 24px 64px rgba(48,51,102,.08);
+  }
+  .conta{
+    padding:48px 40px;
+    color:#fff;
+    min-height:480px;
+    position:relative;
+    overflow:hidden;
+  }
+  .conta-dm{background:var(--dm-navy)}
+  .conta-as{background:var(--dm-purple)}
+  .conta::after{
+    content:"";
+    position:absolute;
+    bottom:-100px;right:-100px;
+    width:300px;height:300px;
+    border-radius:50%;
+    background:rgba(255,255,255,.05);
+  }
+  .conta-mark{
+    display:inline-block;
+    padding:6px 14px;
+    background:rgba(255,255,255,.18);
+    border-radius:100px;
+    font-size:10px;
+    letter-spacing:.2em;
+    text-transform:uppercase;
+    font-weight:700;
+    margin-bottom:20px;
+  }
+  .conta h4{
+    font-family:'Archivo Black',sans-serif;
+    font-size:42px;
+    line-height:.95;
+    margin-bottom:8px;
+  }
+  .conta .handle{
+    font-size:13px;
+    opacity:.7;
+    margin-bottom:28px;
+    letter-spacing:.05em;
+  }
+  .conta-attr{margin-bottom:28px}
+  .conta-attr-label{
+    font-size:11px;
+    letter-spacing:.2em;
+    text-transform:uppercase;
+    opacity:.6;
+    margin-bottom:10px;
+  }
+  .conta-pills{
+    display:flex;flex-wrap:wrap;gap:8px;
+  }
+  .pill{
+    background:rgba(255,255,255,.14);
+    padding:6px 14px;
+    border-radius:100px;
+    font-size:12px;
+    font-weight:500;
+  }
+  .conta-pills.tone .pill{background:var(--dm-yellow-vivid);color:var(--dm-navy);font-weight:700}
+  .conta-as .conta-pills.tone .pill{background:var(--dm-lime);color:var(--dm-navy)}
+
+  /* ============ PAUTAS / IDEIAS ============ */
+  .ideias{background:var(--dm-navy);color:#fff}
+  .ideias .section-title{color:#fff}
+  .ideias .section-eyebrow{color:var(--dm-lime)}
+  .ideias .section-eyebrow::before{background:var(--dm-lime)}
+  .ideias .section-lead{color:rgba(255,255,255,.75)}
+  .ideia-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+  }
+  .ideia{
+    background:rgba(255,255,255,.05);
+    border:1px solid rgba(255,255,255,.1);
+    border-radius:16px;
+    padding:28px 24px;
+    position:relative;
+    transition:transform .3s ease, border-color .3s ease;
+  }
+  .ideia:hover{
+    transform:translateY(-4px);
+    border-color:var(--dm-yellow-vivid);
+  }
+  .ideia .codename{
+    font-family:'Caveat Brush',cursive;
+    font-size:28px;
+    color:var(--dm-yellow-vivid);
+    margin-bottom:14px;
+    transform:rotate(-2deg);
+    display:inline-block;
+  }
+  .ideia h5{
+    font-family:'Archivo Black',sans-serif;
+    font-size:18px;
+    line-height:1.15;
+    margin-bottom:12px;
+    text-transform:uppercase;
+  }
+  .ideia p{font-size:13px;line-height:1.55;color:rgba(255,255,255,.78);margin-bottom:14px}
+  .ideia-meta{
+    display:flex;
+    gap:6px;
+    flex-wrap:wrap;
+  }
+  .ideia-meta span{
+    font-size:10px;
+    letter-spacing:.1em;
+    text-transform:uppercase;
+    padding:4px 10px;
+    border-radius:100px;
+    border:1px solid rgba(255,255,255,.18);
+  }
+  .ideia-meta .format{background:var(--dm-red);border-color:var(--dm-red);font-weight:700}
+  .ideia-meta .channel{background:var(--dm-green);border-color:var(--dm-green);font-weight:700}
+
+  /* ============ ROADMAP ============ */
+  .roadmap{background:var(--dm-cream)}
+  .roadmap-rail{
+    margin-top:48px;
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:24px;
+    position:relative;
+  }
+  .roadmap-rail::before{
+    content:"";
+    position:absolute;
+    top:48px;left:24px;right:24px;
+    height:2px;
+    background:repeating-linear-gradient(90deg,var(--dm-navy) 0 8px,transparent 8px 16px);
+    z-index:0;
+  }
+  .phase{position:relative;z-index:1}
+  .phase-node{
+    width:96px;height:96px;
+    background:#fff;
+    border:3px solid var(--dm-navy);
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    margin-bottom:24px;
+    font-family:'Archivo Black',sans-serif;
+    font-size:32px;
+    color:var(--dm-navy);
+  }
+  .phase:nth-child(1) .phase-node{background:var(--dm-yellow-vivid);border-color:var(--dm-yellow)}
+  .phase:nth-child(2) .phase-node{background:var(--dm-red);color:#fff;border-color:var(--dm-red)}
+  .phase:nth-child(3) .phase-node{background:var(--dm-green);color:#fff;border-color:var(--dm-green)}
+  .phase:nth-child(4) .phase-node{background:var(--dm-navy);color:#fff;border-color:var(--dm-navy)}
+  .phase h5{
+    font-family:'Archivo Black',sans-serif;
+    font-size:18px;
+    color:var(--dm-navy);
+    margin-bottom:8px;
+    text-transform:uppercase;
+  }
+  .phase .when{
+    font-size:11px;
+    letter-spacing:.15em;
+    text-transform:uppercase;
+    color:var(--dm-red);
+    margin-bottom:12px;
+    font-weight:700;
+  }
+  .phase p{font-size:13px;line-height:1.5;color:#555}
+
+  /* ============ FOOTER ============ */
+  footer{
+    background:var(--dm-ink);
+    color:#fff;
+    padding:80px 0 40px;
+    position:relative;
+    overflow:hidden;
+  }
+  footer::before{
+    content:"";
+    position:absolute;
+    top:0;left:0;right:0;
+    height:8px;
+    background:linear-gradient(90deg,
+      var(--dm-yellow) 0%, var(--dm-yellow) 25%,
+      var(--dm-red) 25%, var(--dm-red) 50%,
+      var(--dm-blue) 50%, var(--dm-blue) 75%,
+      var(--dm-green) 75%, var(--dm-green) 100%);
+  }
+  .footer-grid{
+    display:grid;
+    grid-template-columns:1.5fr 1fr 1fr;
+    gap:64px;
+    margin-bottom:64px;
+  }
+  .signature{
+    font-family:'Archivo Black',sans-serif;
+    font-size:48px;
+    line-height:.95;
+    margin-bottom:16px;
+  }
+  .signature .red{color:var(--tgt-red)}
+  .footer-tagline{
+    font-size:14px;
+    color:rgba(255,255,255,.6);
+    max-width:380px;
+    line-height:1.6;
+    margin-bottom:32px;
+  }
+  .tgt-block{
+    display:flex;
+    align-items:center;
+    gap:16px;
+  }
+  .tgt-logo{
+    font-family:'Archivo Black',sans-serif;
+    font-size:36px;
+    color:var(--tgt-red);
+    line-height:1;
+  }
+  .tgt-text small{
+    display:block;
+    font-size:9px;
+    letter-spacing:.25em;
+    color:rgba(255,255,255,.5);
+    text-transform:uppercase;
+  }
+  .tgt-text strong{
+    font-size:13px;
+    color:#fff;
+    font-weight:700;
+    letter-spacing:.05em;
+  }
+  .foot-col h6{
+    font-size:11px;
+    letter-spacing:.2em;
+    text-transform:uppercase;
+    color:rgba(255,255,255,.5);
+    margin-bottom:18px;
+  }
+  .foot-col p, .foot-col li{
+    font-size:13px;
+    color:rgba(255,255,255,.75);
+    line-height:1.7;
+    list-style:none;
+  }
+  .credit{
+    padding-top:32px;
+    border-top:1px solid rgba(255,255,255,.1);
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:24px;
+    flex-wrap:wrap;
+  }
+  .credit p{
+    font-size:12px;
+    color:rgba(255,255,255,.5);
+    line-height:1.6;
+  }
+  .credit p strong{color:#fff;font-weight:600}
+  .credit-tag{
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    padding:8px 14px;
+    background:rgba(255,255,255,.05);
+    border-radius:100px;
+    font-size:11px;
+    letter-spacing:.1em;
+    color:rgba(255,255,255,.7);
+  }
+
+  /* ============ EVIDENCE BUTTON ============ */
+  .evidence-btn{
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    margin-top:14px;
+    padding:8px 14px;
+    background:transparent;
+    border:1.5px solid rgba(255,255,255,.22);
+    border-radius:100px;
+    color:#fff;
+    font-family:'Poppins',sans-serif;
+    font-size:11px;
+    letter-spacing:.12em;
+    text-transform:uppercase;
+    font-weight:600;
+    cursor:pointer;
+    transition:all .25s ease;
+  }
+  .evidence-btn:hover{
+    border-color:var(--dm-yellow-vivid);
+    background:var(--dm-yellow-vivid);
+    color:var(--dm-navy);
+    transform:translateY(-1px);
+  }
+  .evidence-btn::before{
+    content:"";
+    width:14px;height:14px;
+    background:currentColor;
+    -webkit-mask:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z'/><polyline points='14 2 14 8 20 8'/><line x1='16' y1='13' x2='8' y2='13'/><line x1='16' y1='17' x2='8' y2='17'/></svg>") center/contain no-repeat;
+    mask:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z'/><polyline points='14 2 14 8 20 8'/><line x1='16' y1='13' x2='8' y2='13'/><line x1='16' y1='17' x2='8' y2='17'/></svg>") center/contain no-repeat;
+  }
+  /* Versão clara para usar em fundos brancos (caderno de pautas tem fundo navy, então mantém igual) */
+  .evidence-btn.light{
+    border-color:rgba(48,51,102,.22);
+    color:var(--dm-navy);
+  }
+  .evidence-btn.light:hover{
+    background:var(--dm-navy);
+    color:#fff;
+    border-color:var(--dm-navy);
+  }
+
+  /* ============ MODAL ============ */
+  .modal-overlay{
+    position:fixed;
+    inset:0;
+    z-index:1000;
+    display:none;
+    align-items:center;
+    justify-content:center;
+    padding:24px;
+    opacity:0;
+    transition:opacity .25s ease;
+  }
+  .modal-overlay.open{
+    display:flex;
+    opacity:1;
+  }
+  .modal-backdrop{
+    position:absolute;
+    inset:0;
+    background:rgba(20,22,40,.78);
+    backdrop-filter:blur(8px);
+  }
+  .modal-card{
+    position:relative;
+    background:var(--dm-cream);
+    width:100%;
+    max-width:780px;
+    max-height:90vh;
+    border-radius:24px;
+    overflow:hidden;
+    box-shadow:0 32px 80px rgba(0,0,0,.4);
+    transform:translateY(20px) scale(.98);
+    transition:transform .35s cubic-bezier(.2,.8,.2,1);
+    display:flex;
+    flex-direction:column;
+  }
+  .modal-overlay.open .modal-card{
+    transform:translateY(0) scale(1);
+  }
+  .modal-header{
+    background:var(--dm-navy);
+    color:#fff;
+    padding:28px 36px;
+    position:relative;
+    flex-shrink:0;
+  }
+  .modal-header::before{
+    content:"";
+    position:absolute;
+    bottom:0;left:0;right:0;
+    height:4px;
+    background:linear-gradient(90deg,
+      var(--dm-yellow) 0%, var(--dm-yellow) 33%,
+      var(--dm-red) 33%, var(--dm-red) 66%,
+      var(--dm-green) 66%, var(--dm-green) 100%);
+  }
+  .modal-tag{
+    display:inline-block;
+    padding:6px 14px;
+    background:rgba(255,205,0,.18);
+    color:var(--dm-yellow-vivid);
+    border:1px solid rgba(255,205,0,.4);
+    border-radius:100px;
+    font-size:10px;
+    letter-spacing:.18em;
+    text-transform:uppercase;
+    font-weight:700;
+    margin-bottom:14px;
+  }
+  .modal-title{
+    font-family:'Archivo Black',sans-serif;
+    font-size:28px;
+    line-height:1.1;
+    letter-spacing:-.01em;
+    text-transform:uppercase;
+    margin-bottom:6px;
+  }
+  .modal-subtitle{
+    font-size:13px;
+    color:rgba(255,255,255,.65);
+    letter-spacing:.04em;
+  }
+  .modal-close{
+    position:absolute;
+    top:20px;right:24px;
+    width:40px;height:40px;
+    background:rgba(255,255,255,.1);
+    border:1px solid rgba(255,255,255,.2);
+    border-radius:50%;
+    color:#fff;
+    font-size:22px;
+    line-height:1;
+    cursor:pointer;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    transition:all .2s ease;
+    font-family:'Archivo Black',sans-serif;
+  }
+  .modal-close:hover{
+    background:var(--dm-red);
+    border-color:var(--dm-red);
+    transform:rotate(90deg);
+  }
+  .modal-body{
+    padding:36px;
+    overflow-y:auto;
+    flex:1;
+  }
+  .modal-body::-webkit-scrollbar{width:6px}
+  .modal-body::-webkit-scrollbar-track{background:transparent}
+  .modal-body::-webkit-scrollbar-thumb{background:rgba(48,51,102,.2);border-radius:3px}
+
+  .evidence-quote{
+    background:#fff;
+    border-left:6px solid var(--dm-yellow);
+    padding:24px 28px;
+    border-radius:0 14px 14px 0;
+    margin-bottom:32px;
+    position:relative;
+  }
+  .evidence-quote::before{
+    content:"\201C";
+    position:absolute;
+    top:-12px;left:18px;
+    font-family:'Archivo Black',sans-serif;
+    font-size:64px;
+    line-height:1;
+    color:var(--dm-yellow);
+  }
+  .evidence-quote p{
+    font-size:16px;
+    line-height:1.6;
+    color:var(--dm-navy);
+    font-weight:500;
+    font-style:italic;
+    margin-top:14px;
+  }
+  .evidence-quote cite{
+    display:block;
+    margin-top:16px;
+    font-size:11px;
+    letter-spacing:.15em;
+    text-transform:uppercase;
+    font-style:normal;
+    color:var(--dm-red);
+    font-weight:700;
+  }
+  .modal-section{
+    margin-bottom:24px;
+  }
+  .modal-section:last-child{margin-bottom:0}
+  .modal-section h4{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    font-family:'Archivo Black',sans-serif;
+    font-size:13px;
+    text-transform:uppercase;
+    letter-spacing:.06em;
+    color:var(--dm-navy);
+    margin-bottom:12px;
+  }
+  .modal-section h4::before{
+    content:"";
+    width:24px;height:3px;
+    background:var(--dm-red);
+  }
+  .modal-section p{
+    font-size:15px;
+    line-height:1.65;
+    color:#3a3a3a;
+  }
+  .modal-section p strong{color:var(--dm-navy);font-weight:700}
+  .modal-section ul{
+    list-style:none;
+    margin-top:8px;
+  }
+  .modal-section ul li{
+    position:relative;
+    padding:6px 0 6px 24px;
+    font-size:15px;
+    line-height:1.6;
+    color:#3a3a3a;
+  }
+  .modal-section ul li::before{
+    content:"→";
+    position:absolute;
+    left:0;top:6px;
+    color:var(--dm-red);
+    font-weight:700;
+  }
+  .modal-footer-bar{
+    padding:18px 36px;
+    background:#fff;
+    border-top:1px solid #e5e0d8;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-shrink:0;
+    flex-wrap:wrap;
+    gap:10px;
+  }
+  .modal-footer-bar span{
+    font-size:11px;
+    letter-spacing:.12em;
+    text-transform:uppercase;
+    color:#888;
+  }
+  .modal-footer-bar span strong{color:var(--dm-navy)}
+  .modal-footer-bar .page-ref{
+    background:var(--dm-navy);
+    color:#fff;
+    padding:6px 14px;
+    border-radius:100px;
+    font-size:11px;
+    letter-spacing:.1em;
+    text-transform:uppercase;
+    font-weight:700;
+  }
+
+  /* Adapta o botão dentro do .ideia (já dark) */
+  .ideia .evidence-btn{margin-top:14px}
+
+  /* Body scroll lock quando modal aberto */
+  body.modal-open{overflow:hidden}
+
+  /* RESPONSIVE */
+  @media (max-width:1024px){
+    .container{padding:0 32px}
+    section{padding:80px 0}
+    .bu-grid,.ideia-grid,.pillar-grid,.roadmap-rail{grid-template-columns:repeat(2,1fr)}
+    .roadmap-rail::before{display:none}
+    .trend-block{grid-template-columns:1fr;gap:24px}
+    .trend-num{font-size:80px}
+    .activations{grid-template-columns:1fr}
+    .cenario-grid{grid-template-columns:1fr;gap:48px}
+    .conta-split{grid-template-columns:1fr}
+    .footer-grid{grid-template-columns:1fr;gap:40px}
+    .stats-row{grid-template-columns:1fr}
+  }
+  @media (max-width:640px){
+    .container{padding:0 20px}
+    .hero h1{font-size:48px}
+    .bu-grid,.ideia-grid,.pillar-grid{grid-template-columns:1fr}
+    .roadmap-rail{grid-template-columns:1fr}
+    .hero-meta{gap:24px}
+  }
+</style>
+</head>
+<body>
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <svg class="squiggle s1" viewBox="0 0 200 200" fill="none">
+    <path d="M20,100 Q50,40 100,100 T180,100" stroke="currentColor" stroke-width="14" stroke-linecap="round"/>
+    <path d="M30,140 Q60,80 120,140 T190,120" stroke="currentColor" stroke-width="10" stroke-linecap="round" opacity=".6"/>
+  </svg>
+  <svg class="squiggle s2" viewBox="0 0 200 200" fill="none">
+    <path d="M10,80 Q60,120 110,60 T190,90" stroke="currentColor" stroke-width="16" stroke-linecap="round"/>
+  </svg>
+  <div class="container">
+    <div class="badge-row">
+      <span class="partner-mark"><span class="pulse-dot"></span>Documento Estratégico · TGT × De Marchi</span>
+      <span class="partner-mark">Maio 2026</span>
+    </div>
+    <p class="eyebrow">Inteligência de Tendências · Social Media · 2026</p>
+    <h1>
+      Menus do<br>
+      <span class="red-stroke">Futuro 4</span>
+      <span class="accent">virou pauta</span>
+    </h1>
+    <p class="hero-lead">
+      Como traduzir as <strong>4 macrotendências globais</strong> do food service identificadas pela <strong>Unilever Food Solutions</strong> em <strong>oportunidades concretas de ativação</strong> para cada Business Unit da De Marchi — do industrial ao Açaí Sport, do FLV de supermercado ao consumidor final.
+    </p>
+    <div class="hero-meta">
+      <div>Para<strong>De Marchi · Família de marcas</strong></div>
+      <div>Por<strong>TGT — A agência além do marketing</strong></div>
+      <div>Base de Pesquisa<strong>Unilever Food Solutions · Menus do Futuro 4</strong></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CENÁRIO ============ -->
+<section class="cenario">
+  <div class="container">
+    <p class="section-eyebrow">Por que essa pesquisa importa para vocês</p>
+    <h2 class="section-title">A pesquisa global<br><span class="script">virou roteiro</span><br>de oportunidades.</h2>
+
+    <div class="cenario-grid">
+      <div>
+        <p style="font-size:18px;line-height:1.7;color:#444;margin-bottom:24px;">
+          O <strong>Menus do Futuro 4</strong> da Unilever Food Solutions é o estudo mais completo de tendências de food service em circulação no Brasil. Ele foi escrito pensando em <strong>chefs, operadores de restaurante e cozinhas industriais</strong> — exatamente o universo onde a <strong>De Marchi opera há quase 100 anos</strong> com sua indústria, in natura, polpas, congelados e linhas Food Service.
+        </p>
+        <p style="font-size:18px;line-height:1.7;color:#444;">
+          Como parceiros estratégicos, mapeamos cada uma das 4 macrotendências contra o portfólio completo da De Marchi e da família de marcas — Açaí Sport, Top Açaí, Búfalo, Bites, Mandioca e Polenta, Pão de Queijo, Massas, Polpas, Frutas Congeladas, Legumes Gourmet e a operação de Administração FLV em supermercados — para mostrar onde o seu negócio <strong>já está pronto para surfar essas ondas</strong>.
+        </p>
+      </div>
+      <div class="pull-quote">
+        <span class="mark">"</span>
+        <p>"Em 2026, haverá uma mudança de foco: dos ingredientes em si para uma valorização crescente da habilidade e do domínio técnico do chef envolvido na criação dos pratos."</p>
+        <cite>— Joanne Limoanco Gendrano · Chef Executiva UFS</cite>
+      </div>
+    </div>
+
+    <div class="stats-row">
+      <div class="stat">
+        <div class="num">84%</div>
+        <p class="label">da Geração Z se alimenta durante o deslocamento diário — lanche virou refeição estratégica. Janela direta para Açaí Sport, Bites e Pão de Queijo.</p>
+      </div>
+      <div class="stat">
+        <div class="num">⅔</div>
+        <p class="label">dos consumidores Gen Z encaram ir comer fora como ocasião especial, mesmo em fast food. Experiência supera preço — narrativa de marca importa.</p>
+      </div>
+      <div class="stat">
+        <div class="num">+70%</div>
+        <p class="label">de crescimento na produção de açaí nos últimos 5 anos no Brasil (IBGE) — categoria movimentando R$8 bi/ano. Açaí Sport joga em casa.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BU MAP ============ -->
+<section class="bu-section">
+  <div class="container">
+    <p class="section-eyebrow">O Business da De Marchi</p>
+    <h2 class="section-title">Seis frentes,<br>uma <span class="green">raiz só</span>.</h2>
+    <p class="section-lead">
+      Antes de propor pauta, recapitulamos rápido o ecossistema. A De Marchi não é uma marca — é uma <strong>plataforma guarda-chuva</strong> que sustenta 18 linhas de produto e 4 modelos de negócio. Cada um conversa com um público distinto, e a pesquisa Unilever ataca todos eles.
+    </p>
+
+    <div class="bu-grid">
+      <div class="bu-card bu1">
+        <div>
+          <div class="num">01</div>
+          <h4>Industrial<br>B2B</h4>
+          <p>Matéria-prima e insumos para indústrias alimentícias, hotéis, restaurantes e catering. Produção sob demanda em padrões SGF, FDA, BRC Food, FSSC 22000.</p>
+        </div>
+        <ul>
+          <li>3 unidades fabris (SP · RS · PA)</li>
+          <li>Polpas, preparados, concentrados, congelados</li>
+        </ul>
+      </div>
+
+      <div class="bu-card bu2">
+        <div>
+          <div class="num">02</div>
+          <h4>Food Service<br>Linhas Pro</h4>
+          <p>Soluções prontas para chefs: Mandioca & Polenta linha Food Service, Bites, Al Forno, Pão de Queijo, Massas De Marchi, Mix Legumes Gourmet, King Beef.</p>
+        </div>
+        <ul>
+          <li>Padrão. Praticidade. Performance.</li>
+          <li>Da cozinha industrial ao restaurante autoral</li>
+        </ul>
+      </div>
+
+      <div class="bu-card bu3">
+        <div>
+          <div class="num">03</div>
+          <h4>Administração<br>FLV</h4>
+          <p>Operação completa da seção de Frutas, Legumes e Verduras de supermercados e atacadistas. Planejamento, abastecimento, gestão de perdas e lucratividade.</p>
+        </div>
+        <ul>
+          <li>Loja sempre abastecida</li>
+          <li>Menor perda · maior margem</li>
+        </ul>
+      </div>
+
+      <div class="bu-card bu4">
+        <div>
+          <div class="num">04</div>
+          <h4>In Natura<br>& Distribuição</h4>
+          <p>Frutas, legumes e verduras frescos para Brasil e exterior, com cadeia logística própria desde os anos 90 (Distribuidoras DM).</p>
+        </div>
+        <ul>
+          <li>CEASA · Mercados · Exportação</li>
+          <li>Rastreabilidade do plantio à mesa</li>
+        </ul>
+      </div>
+
+      <div class="bu-card bu5">
+        <div>
+          <div class="num">05</div>
+          <h4>Açaí Sport<br>B2C Lifestyle</h4>
+          <p>O atleta da família. Marca-conceito jovem para conversar com o público B2C 18–34 que escolhe por lifestyle. Pré/pós-treino, praia, pós-trilha, snack rápido.</p>
+        </div>
+        <ul>
+          <li>Concorrentes diretos: Oakberry, Frooty, Sambazon</li>
+          <li>Tom vibrante · esportivo · cool · inspirador</li>
+        </ul>
+      </div>
+
+      <div class="bu-card bu6">
+        <div>
+          <div class="num">06</div>
+          <h4>Marcas-Filhas<br>B2C / B2B</h4>
+          <p>Top Açaí Amazônia, Búfalo Açaí, Orgânico Açaí, Sorbet, Gelato, Dr. Nuts, Boníssimo, Sucos Prontos para Beber. Universo expandido de consumo.</p>
+        </div>
+        <ul>
+          <li>Sabor · Saúde · Qualidade · Cuidado</li>
+          <li>Pilares de posicionamento da plataforma</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ AS 4 TENDÊNCIAS ============ -->
+<section class="trends">
+  <div class="container">
+    <p class="section-eyebrow">As 4 Macrotendências · Menus do Futuro 4</p>
+    <h2 class="section-title">Onde cada<br>tendência <span class="script" style="color:var(--dm-yellow-vivid)">encontra</span><br>a De Marchi.</h2>
+    <p class="section-lead">
+      Lemos as 68 páginas da pesquisa para você. Em vez de devolver um resumo genérico, cruzamos cada pilar com produtos, BUs e canais sociais específicos. Tudo o que está abaixo é executável já no próximo ciclo de planejamento.
+    </p>
+
+    <!-- TREND 1 -->
+    <div class="trend-block">
+      <div class="trend-num">01</div>
+      <div class="trend-head">
+        <span class="trend-tag tag-pink">Tendência 01</span>
+        <h3>Comida de<br>Rua Moderna</h3>
+        <p class="trend-body">
+          A revolução da rua entra em <strong>modo artesanal</strong>: ingredientes premium em pratos rápidos, técnica como espetáculo, sustentabilidade no centro. Sabores em ascensão: <strong>gochujang, ube, hot honey, sal defumado</strong>. Técnicas: wok, espeto, brasa, defumação. Culinárias: coreana, filipina, persa, do Oriente Médio.
+        </p>
+
+        <div class="activations">
+          <div class="activation">
+            <div class="label">Açaí Sport · Reels</div>
+            <h5>"Bowl de rua, energia de atleta"</h5>
+            <p>Série de reels com food trucks e ciclistas/skatistas montando bowl Açaí Sport entre treinos. Apresenta como street food saudável de Geração Z.</p>
+            <span class="bu-tag">→ BU Açaí Sport · IG + TikTok</span>
+            <button class="evidence-btn" data-evidence="bowl-rua">Ver embasamento</button>
+          </div>
+          <div class="activation">
+            <div class="label">Food Service · LinkedIn</div>
+            <h5>Linha Mandioca & Polenta como base coreana</h5>
+            <p>Receitas-conceito com chefs parceiros usando polenta De Marchi em substituição ao bolo de arroz coreano — gochujang + queijo derretido. Posiciona linha Food Service para chefs ousados.</p>
+            <span class="bu-tag">→ BU Food Service · LinkedIn + IG</span>
+            <button class="evidence-btn" data-evidence="polenta-coreana">Ver embasamento</button>
+          </div>
+          <div class="activation">
+            <div class="label">Pão de Queijo · TikTok</div>
+            <h5>Pão de Queijo gourmet ao estilo bao</h5>
+            <p>"Reinvente o clássico" — formato bao recheado com pernil desfiado, kimchi, hot honey. Conecta raiz brasileira a sabor coreano sem perder identidade.</p>
+            <span class="bu-tag">→ BU Food Service · TikTok</span>
+            <button class="evidence-btn" data-evidence="pdq-bao">Ver embasamento</button>
+          </div>
+          <div class="activation">
+            <div class="label">Bites · Pop-up Stories</div>
+            <h5>"Bites no espetinho"</h5>
+            <p>Demonstrações de aplicação dos Bites De Marchi em formato espetinho/skewer com molhos defumados artesanais. Conteúdo educativo para operadores.</p>
+            <span class="bu-tag">→ BU Industrial · IG Stories + LinkedIn</span>
+            <button class="evidence-btn" data-evidence="bites-espetinho">Ver embasamento</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- TREND 2 -->
+    <div class="trend-block">
+      <div class="trend-num">02</div>
+      <div class="trend-head">
+        <span class="trend-tag tag-orange">Tendência 02</span>
+        <h3>Cozinha<br>Sem Fronteiras</h3>
+        <p class="trend-body">
+          Não é mais fusão genérica — é <strong>mosaico onde cada ingrediente preserva sua história</strong>. Em alta: culinárias Oaxacana, Andina, Argelina, Sichuan. Ingredientes: ube (cor roxa intensa), toum, shito, hot honey, matcha. A Geração Z compra autenticidade técnica.
+        </p>
+
+        <div class="activations">
+          <div class="activation">
+            <div class="label">Polpas · Receita Global</div>
+            <h5>"Polpas do Brasil, técnicas do mundo"</h5>
+            <p>Série mensal: 1 polpa De Marchi (cupuaçu, graviola, manga) por culinária internacional (drink andino, sobremesa argelina, sauce sichuan). Educa sobre versatilidade B2B.</p>
+            <span class="bu-tag">→ BU Industrial / Food Service</span>
+            <button class="evidence-btn" data-evidence="polpas-global">Ver embasamento</button>
+          </div>
+          <div class="activation">
+            <div class="label">Açaí Sport · Reel Estética</div>
+            <h5>Açaí + Matcha · O bowl global</h5>
+            <p>Açaí Sport em camada com matcha hojicha e topping de pistache. Cores vibrantes (roxo + verde) feitas para Instagram. Posiciona Açaí Sport como wellness sem fronteiras.</p>
+            <span class="bu-tag">→ BU Açaí Sport · Reels + IG</span>
+            <button class="evidence-btn" data-evidence="acai-matcha">Ver embasamento</button>
+          </div>
+          <div class="activation">
+            <div class="label">Frutas Congeladas · Carrossel</div>
+            <h5>"Drinks do mundo com fruta brasileira"</h5>
+            <p>Carrossel com 5 drinks autorais: margarita de cupuaçu, mojito de jabuticaba, sour de jambo. Foca no chef autoral B2C/B2B que busca diferenciação.</p>
+            <span class="bu-tag">→ BU Frutas Congeladas · IG + Pinterest</span>
+            <button class="evidence-btn" data-evidence="drinks-mundo">Ver embasamento</button>
+          </div>
+          <div class="activation">
+            <div class="label">Linha Food Service · LinkedIn</div>
+            <h5>"Mandioca brasileira como ingrediente-passaporte"</h5>
+            <p>Artigos no LinkedIn mostrando aplicações da linha Mandioca & Polenta em pratos de chefs do Oriente Médio, Andinos e Asiáticos. Reposiciona o ingrediente como global.</p>
+            <span class="bu-tag">→ BU Food Service · LinkedIn</span>
+            <button class="evidence-btn" data-evidence="mandioca-passaporte">Ver embasamento</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- TREND 3 -->
+    <div class="trend-block">
+      <div class="trend-num">03</div>
+      <div class="trend-head">
+        <span class="trend-tag tag-purple">Tendência 03</span>
+        <h3>Raízes<br>Culinárias</h3>
+        <p class="trend-body">
+          <strong>Tradição virou trend.</strong> Ingredientes nativos como itens premium, cozimento lento, chefs como contadores de história. A Geração Z busca pratos com lugar, pessoa e tempo. <em>A De Marchi tem uma história de quase 100 anos pronta para virar conteúdo.</em>
+        </p>
+
+        <div class="activations">
+          <div class="activation">
+            <div class="label">Institucional · Mini-Doc</div>
+            <h5>"De 1930 ao prato do chef"</h5>
+            <p>Série em capítulos curtos contando a chegada da família De Marchi da Itália em Jundiaí, o plantio de uvas, a primeira fábrica, a expansão para o Pará com o açaí. Material para LinkedIn, YouTube e IG.</p>
+            <span class="bu-tag">→ Conta De Marchi · Brand · Multi-canal</span>
+            <button class="evidence-btn" data-evidence="mini-doc">Ver embasamento</button>
+          </div>
+          <div class="activation">
+            <div class="label">Top Açaí Amazônia · Origem</div>
+            <h5>"A fruta que veio do Pará"</h5>
+            <p>Conteúdo de bastidor da unidade fabril em PA, com ribeirinhos parceiros, manejo sustentável, da colheita ao freezer. Conecta com a busca por procedência da Gen Z.</p>
+            <span class="bu-tag">→ BU Top Açaí · IG + TikTok</span>
+            <button class="evidence-btn" data-evidence="top-acai-para">Ver embasamento</button>
+          </div>
+          <div class="activation">
+            <div class="label">Pão de Queijo · Storytelling</div>
+            <h5>"O queijo que sai do interior"</h5>
+            <p>Mini-série de stories conectando o Pão de Queijo De Marchi com produtores de leite e queijo no interior do Brasil. Tradição mineira + escala industrial.</p>
+            <span class="bu-tag">→ BU Pão de Queijo · IG Stories + Reels</span>
+            <button class="evidence-btn" data-evidence="pdq-interior">Ver embasamento</button>
+          </div>
+          <div class="activation">
+            <div class="label">Sucos Concentrados · LinkedIn</div>
+            <h5>"O concentrado que respeita a safra"</h5>
+            <p>Conteúdo técnico para B2B mostrando como o concentrado De Marchi preserva o perfil aromático da fruta — calendário de safras, condições de plantio, rastreabilidade.</p>
+            <span class="bu-tag">→ BU Industrial · LinkedIn</span>
+            <button class="evidence-btn" data-evidence="concentrado-safra">Ver embasamento</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- TREND 4 -->
+    <div class="trend-block">
+      <div class="trend-num">04</div>
+      <div class="trend-head">
+        <span class="trend-tag tag-green">Tendência 04</span>
+        <h3>Gastronomia<br>Personalizada</h3>
+        <p class="trend-body">
+          O consumidor quer <strong>sentir controle</strong>. Bowls montáveis, molhos extras, técnicas variáveis sobre o mesmo ingrediente-base. Em alta: cores vibrantes (ube, beterraba), sabores intensos (sal defumado, picles de endro), interatividade visual. Personalização é a próxima conversão.
+        </p>
+
+        <div class="activations">
+          <div class="activation">
+            <div class="label">Açaí Sport · Filtro IG</div>
+            <h5>"Monte o seu bowl"</h5>
+            <p>Filtro interativo de Instagram onde o usuário monta o próprio bowl Açaí Sport — toppings (Dr. Nuts, frutas congeladas, granola), formato, cremosidade. Resultado vira sticker compartilhável.</p>
+            <span class="bu-tag">→ BU Açaí Sport · IG AR + UGC</span>
+            <button class="evidence-btn" data-evidence="filtro-bowl">Ver embasamento</button>
+          </div>
+          <div class="activation">
+            <div class="label">Adm. FLV · Supermercado</div>
+            <h5>Ilha de "Bowl em 3 passos"</h5>
+            <p>Ativação física no FLV administrado pela De Marchi: ilha com 3 escolhas (base · fruta · topping) usando frutas frescas e congeladas. Conteúdo gerado pelo shopper vira UGC para a De Marchi.</p>
+            <span class="bu-tag">→ BU Adm FLV · PDV + IG</span>
+            <button class="evidence-btn" data-evidence="ilha-flv">Ver embasamento</button>
+          </div>
+          <div class="activation">
+            <div class="label">Polpas · "Mix tropical"</div>
+            <h5>Kit personalizável de smoothie</h5>
+            <p>Combos rotativos de polpas De Marchi (3 polpas/mês escolhidas pelo público via enquete IG Stories). Engaja a comunidade na escolha do próximo lançamento sazonal.</p>
+            <span class="bu-tag">→ BU Polpas · IG Stories + e-commerce</span>
+            <button class="evidence-btn" data-evidence="kit-smoothie">Ver embasamento</button>
+          </div>
+          <div class="activation">
+            <div class="label">Food Service · Carrossel</div>
+            <h5>"Um ingrediente, 5 técnicas"</h5>
+            <p>Mandioca De Marchi preparada de 5 formas (frita, grelhada, assada, em purê, em chips). Mostra versatilidade do mesmo SKU e respeita orçamento enxuto do operador.</p>
+            <span class="bu-tag">→ BU Food Service · LinkedIn + IG</span>
+            <button class="evidence-btn" data-evidence="cinco-tecnicas">Ver embasamento</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ============ DUAS CONTAS ============ -->
+<section class="duas-contas">
+  <div class="container">
+    <p class="section-eyebrow">Arquitetura social media</p>
+    <h2 class="section-title">Duas contas,<br><span class="script">duas histórias</span>, um DNA.</h2>
+    <p class="section-lead">
+      Manter @demarchioficial e @acai.sportoficial como contas distintas é o que permite atacar as 4 tendências simultaneamente sem virar "salada mista". Cada conta recebe os pilares de pauta que conversam com sua audiência primária — e os ganchos da pesquisa Unilever entram de forma calibrada em cada uma.
+    </p>
+
+    <div class="conta-split">
+      <div class="conta conta-dm">
+        <span class="conta-mark">Conta Mãe · B2B + Brand</span>
+        <h4>@demarchioficial</h4>
+        <p class="handle">Autoridade · Abrangência · Cadeia logística</p>
+        <div class="conta-attr">
+          <p class="conta-attr-label">Tom de voz (Guide oficial)</p>
+          <div class="conta-pills tone">
+            <span class="pill">Acolhedor</span>
+            <span class="pill">Confiável</span>
+            <span class="pill">Abrangente</span>
+            <span class="pill">Técnico</span>
+          </div>
+        </div>
+        <div class="conta-attr">
+          <p class="conta-attr-label">Tendências prioritárias</p>
+          <div class="conta-pills">
+            <span class="pill">03 · Raízes Culinárias</span>
+            <span class="pill">02 · Cozinha Sem Fronteiras</span>
+            <span class="pill">04 · Personalização (FLV)</span>
+          </div>
+        </div>
+        <div class="conta-attr">
+          <p class="conta-attr-label">Canais e formatos</p>
+          <div class="conta-pills">
+            <span class="pill">LinkedIn (artigos técnicos)</span>
+            <span class="pill">IG (institucional + receitas)</span>
+            <span class="pill">YouTube (mini-docs)</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="conta conta-as">
+        <span class="conta-mark">Conta Filha · B2C Lifestyle</span>
+        <h4>@acai.sportoficial</h4>
+        <p class="handle">Energia · Movimento · Geração Z</p>
+        <div class="conta-attr">
+          <p class="conta-attr-label">Tom de voz (Guide oficial)</p>
+          <div class="conta-pills tone">
+            <span class="pill">Vibrante</span>
+            <span class="pill">Esportivo</span>
+            <span class="pill">Cool</span>
+            <span class="pill">Inspirador</span>
+          </div>
+        </div>
+        <div class="conta-attr">
+          <p class="conta-attr-label">Tendências prioritárias</p>
+          <div class="conta-pills">
+            <span class="pill">01 · Comida de Rua Moderna</span>
+            <span class="pill">04 · Personalização (Bowl)</span>
+            <span class="pill">02 · Sem Fronteiras (estética)</span>
+          </div>
+        </div>
+        <div class="conta-attr">
+          <p class="conta-attr-label">Canais e formatos</p>
+          <div class="conta-pills">
+            <span class="pill">TikTok (esporte + lifestyle)</span>
+            <span class="pill">IG Reels (cor + movimento)</span>
+            <span class="pill">UGC com atletas e criadores</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PILARES EDITORIAIS ============ -->
+<section class="calendar">
+  <div class="container">
+    <p class="section-eyebrow">Estrutura editorial recomendada</p>
+    <h2 class="section-title">4 pilares,<br>uma <span class="green">cadência única</span>.</h2>
+    <p class="section-lead">
+      Cada pilar abaixo organiza o calendário mensal e pode ser distribuído entre as duas contas conforme tom de voz. A proporção sugerida está alinhada com os princípios da pesquisa Unilever: <strong>técnica como espetáculo, narrativa como diferencial, personalização como gancho de engajamento</strong>.
+    </p>
+
+    <div class="pillar-grid">
+      <div class="pillar">
+        <div class="pillar-icon">01</div>
+        <h5>Raízes & Origem</h5>
+        <p class="pct">30% DA PAUTA</p>
+        <p>História da família, lavouras, ribeirinhos do Pará, queijo do interior, processos certificados (SGF, FDA, BRC).</p>
+        <ul>
+          <li>Mini-doc "Da Itália a Jundiaí"</li>
+          <li>Bastidor da safra do açaí</li>
+          <li>Conheça nossas 3 fábricas</li>
+        </ul>
+      </div>
+
+      <div class="pillar">
+        <div class="pillar-icon">02</div>
+        <h5>Cozinha & Técnica</h5>
+        <p class="pct">30% DA PAUTA</p>
+        <p>Receitas, aplicações no Food Service, chefs convidados, técnicas em alta (wok, defumação, brasa, cozimento lento).</p>
+        <ul>
+          <li>"Um SKU, 5 técnicas"</li>
+          <li>Receita global com polpa BR</li>
+          <li>Live de chef com Mandioca & Polenta</li>
+        </ul>
+      </div>
+
+      <div class="pillar">
+        <div class="pillar-icon">03</div>
+        <h5>Lifestyle & Movimento</h5>
+        <p class="pct">25% DA PAUTA · ÊNFASE EM @ACAÍ.SPORT</p>
+        <p>Atletas, treinos, praia, trilha, energia. Identidade Geração Z. UGC, parcerias com criadores, filtros AR.</p>
+        <ul>
+          <li>Reels pré/pós treino</li>
+          <li>"Bowl em 30 segundos"</li>
+          <li>Patrocínio de corridas urbanas</li>
+        </ul>
+      </div>
+
+      <div class="pillar">
+        <div class="pillar-icon">04</div>
+        <h5>Mercado & Negócio</h5>
+        <p class="pct">15% DA PAUTA · LINKEDIN</p>
+        <p>Conteúdo técnico-comercial: gestão de FLV, redução de perdas, lucratividade, tendências de food service citando UFS.</p>
+        <ul>
+          <li>Case Adm. FLV em supermercado</li>
+          <li>"Como reduzir perdas em hortifruti"</li>
+          <li>Webinar sobre cardápios do futuro</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ IDEIAS / PAUTAS PRONTAS ============ -->
+<section class="ideias">
+  <div class="container">
+    <p class="section-eyebrow">Caderno de pautas · Trimestre 01</p>
+    <h2 class="section-title">12 ideias<br>prontas para<br><span class="script" style="color:var(--dm-yellow-vivid)">entrar no ar</span>.</h2>
+    <p class="section-lead">
+      Cada ideia abaixo já está mapeada por formato, canal, BU e tendência. São conceitos que podemos colocar em produção imediatamente — material para 3 meses de calendário editorial robusto cobrindo o ecossistema completo De Marchi.
+    </p>
+
+    <div class="ideia-grid">
+      <div class="ideia">
+        <span class="codename">Raiz Italiana</span>
+        <h5>1942 — A semente</h5>
+        <p>Vídeo de abertura da série institucional contando o desembarque da família De Marchi no Brasil. Imagens de arquivo + reconstituição + voz off do herdeiro atual.</p>
+        <div class="ideia-meta">
+          <span class="format">Reels + YT</span>
+          <span class="channel">@demarchi</span>
+          <span>Raízes</span>
+        </div>
+        <button class="evidence-btn" data-evidence="raiz-italiana">Ver embasamento</button>
+      </div>
+
+      <div class="ideia">
+        <span class="codename">Açaí na rua</span>
+        <h5>Pop-up Açaí Sport</h5>
+        <p>Ativação em corrida urbana de SP/RJ com tenda Açaí Sport entregando bowls pós-prova. Cobertura ao vivo + criadores de fitness gerando UGC.</p>
+        <div class="ideia-meta">
+          <span class="format">UGC + Stories</span>
+          <span class="channel">@acai.sport</span>
+          <span>Rua Moderna</span>
+        </div>
+        <button class="evidence-btn" data-evidence="popup-corrida">Ver embasamento</button>
+      </div>
+
+      <div class="ideia">
+        <span class="codename">Polenta global</span>
+        <h5>Polenta · 5 destinos</h5>
+        <p>Carrossel mensal com chefs aplicando a Mandioca & Polenta Food Service em pratos do Sichuan, do Oriente Médio, da Andina, da Filipina e do Brasil. Receita + storytelling.</p>
+        <div class="ideia-meta">
+          <span class="format">Carrossel</span>
+          <span class="channel">@demarchi</span>
+          <span>Sem Fronteiras</span>
+        </div>
+        <button class="evidence-btn" data-evidence="polenta-5-destinos">Ver embasamento</button>
+      </div>
+
+      <div class="ideia">
+        <span class="codename">Bowl Builder</span>
+        <h5>Filtro AR no Instagram</h5>
+        <p>Ferramenta lúdica que deixa o usuário montar o próprio bowl Açaí Sport e compartilhar como sticker. Cada interação vira impressão orgânica de marca.</p>
+        <div class="ideia-meta">
+          <span class="format">AR Filter</span>
+          <span class="channel">@acai.sport</span>
+          <span>Personalização</span>
+        </div>
+        <button class="evidence-btn" data-evidence="bowl-builder">Ver embasamento</button>
+      </div>
+
+      <div class="ideia">
+        <span class="codename">Cor que vende</span>
+        <h5>Açaí + ube + matcha</h5>
+        <p>Reels estético explorando as três cores quentes do food service 2026: roxo Açaí Sport, roxo ube, verde matcha. Slow motion, motion design, sem fala — música atual.</p>
+        <div class="ideia-meta">
+          <span class="format">Reel · ASMR</span>
+          <span class="channel">@acai.sport</span>
+          <span>Sem Fronteiras</span>
+        </div>
+        <button class="evidence-btn" data-evidence="cor-vende">Ver embasamento</button>
+      </div>
+
+      <div class="ideia">
+        <span class="codename">FLV ao vivo</span>
+        <h5>Bastidor do hortifruti</h5>
+        <p>Mini-série mostrando como a operação de Adm. FLV chega antes do amanhecer no supermercado, organiza ilha, repõe, gerencia perdas. Conteúdo B2B premiável.</p>
+        <div class="ideia-meta">
+          <span class="format">Mini-doc</span>
+          <span class="channel">@demarchi · LinkedIn</span>
+          <span>Negócio</span>
+        </div>
+        <button class="evidence-btn" data-evidence="flv-bastidor">Ver embasamento</button>
+      </div>
+
+      <div class="ideia">
+        <span class="codename">Pão Coreano</span>
+        <h5>PdQ recheado de kimchi</h5>
+        <p>Receita-viral cruzando o Pão de Queijo De Marchi com kimchi caseiro e hot honey. Conecta raiz brasileira e tendência coreana — pura cultura Gen Z.</p>
+        <div class="ideia-meta">
+          <span class="format">TikTok Vertical</span>
+          <span class="channel">@demarchi</span>
+          <span>Rua Moderna</span>
+        </div>
+        <button class="evidence-btn" data-evidence="pao-coreano">Ver embasamento</button>
+      </div>
+
+      <div class="ideia">
+        <span class="codename">Safra na ponta</span>
+        <h5>Calendário de polpas</h5>
+        <p>Conteúdo educativo mostrando qual fruta está na safra a cada mês e quais polpas De Marchi capturam esse pico. Útil pra chef, pra nutricionista e pra consumidor.</p>
+        <div class="ideia-meta">
+          <span class="format">Carrossel mensal</span>
+          <span class="channel">@demarchi</span>
+          <span>Raízes</span>
+        </div>
+        <button class="evidence-btn" data-evidence="safra-ponta">Ver embasamento</button>
+      </div>
+
+      <div class="ideia">
+        <span class="codename">Treino-bowl</span>
+        <h5>10 atletas, 10 fórmulas</h5>
+        <p>Atletas amadores (surfista, corredor, ciclista, jogador amador, escalador, etc) revelando sua "fórmula" de bowl Açaí Sport pré-treino. UGC com seeding orgânico.</p>
+        <div class="ideia-meta">
+          <span class="format">UGC Series</span>
+          <span class="channel">@acai.sport</span>
+          <span>Lifestyle</span>
+        </div>
+        <button class="evidence-btn" data-evidence="treino-bowl">Ver embasamento</button>
+      </div>
+
+      <div class="ideia">
+        <span class="codename">Linha do tempo</span>
+        <h5>De 1930 ao freezer</h5>
+        <p>Carrossel premiado contando as 6 décadas da De Marchi: plantio · CEASA · pré-processamento · indústria · distribuição · lojas FLV. Hardcover storytelling.</p>
+        <div class="ideia-meta">
+          <span class="format">Carrossel longo</span>
+          <span class="channel">@demarchi · LinkedIn</span>
+          <span>Raízes</span>
+        </div>
+        <button class="evidence-btn" data-evidence="linha-tempo">Ver embasamento</button>
+      </div>
+
+      <div class="ideia">
+        <span class="codename">Chef em casa</span>
+        <h5>Lives com chefs UFS</h5>
+        <p>Aproveitar a base de chefs da própria pesquisa Unilever (Thaís Gimenez, Vitor Tsuru, Igor Mochizuki) para lives mensais aplicando produtos De Marchi.</p>
+        <div class="ideia-meta">
+          <span class="format">Live IG</span>
+          <span class="channel">@demarchi</span>
+          <span>Técnica</span>
+        </div>
+        <button class="evidence-btn" data-evidence="chef-casa">Ver embasamento</button>
+      </div>
+
+      <div class="ideia">
+        <span class="codename">Açaí na trend</span>
+        <h5>Top Açaí na ribeira</h5>
+        <p>Documentário curto com ribeirinhos parceiros da unidade fabril Top Açaí (PA), conectando a operação industrial à origem amazônica. Posicionamento de procedência forte.</p>
+        <div class="ideia-meta">
+          <span class="format">Mini-doc</span>
+          <span class="channel">@demarchi · YT</span>
+          <span>Raízes</span>
+        </div>
+        <button class="evidence-btn" data-evidence="acai-ribeira">Ver embasamento</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ROADMAP ============ -->
+<section class="roadmap">
+  <div class="container">
+    <p class="section-eyebrow">Próximos passos</p>
+    <h2 class="section-title">De onde<br>a gente <span class="green">começa</span>.</h2>
+    <p class="section-lead">
+      Como parceiros estratégicos, propomos um cronograma de 4 fases para colocar a inteligência da pesquisa Unilever em movimento dentro da operação social media De Marchi. Cada fase tem entregáveis claros e métricas associadas.
+    </p>
+
+    <div class="roadmap-rail">
+      <div class="phase">
+        <div class="phase-node">01</div>
+        <h5>Alinhamento</h5>
+        <p class="when">Semana 01–02</p>
+        <p>Workshop com time De Marchi para validar pilares, ajustar pautas por BU, definir KPIs por canal e selecionar as 4 ideias prioritárias para piloto.</p>
+      </div>
+      <div class="phase">
+        <div class="phase-node">02</div>
+        <h5>Piloto</h5>
+        <p class="when">Mês 01–02</p>
+        <p>Produção e veiculação dos 4 conteúdos piloto (1 por tendência), com benchmark de performance contra histórico das contas e dos concorrentes (Oakberry, Sambazon, Frooty).</p>
+      </div>
+      <div class="phase">
+        <div class="phase-node">03</div>
+        <h5>Escala</h5>
+        <p class="when">Mês 03–06</p>
+        <p>Calendário editorial completo no ar, série institucional gravada, parcerias com 3 chefs e 5 criadores ativadas. Relatórios quinzenais de performance.</p>
+      </div>
+      <div class="phase">
+        <div class="phase-node">04</div>
+        <h5>Otimização</h5>
+        <p class="when">Mês 06+</p>
+        <p>Análise de dados, redirecionamento de investimento para os formatos com melhor ROI, expansão para mídia paga e ativações off com base no que funcionou organicamente.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="signature">
+          Vamos juntos<br>
+          <span class="red">cultivar essa safra.</span>
+        </div>
+        <p class="footer-tagline">
+          A De Marchi não precisa virar um restaurante para se beneficiar da pesquisa Unilever — basta traduzir as tendências que os chefs vão executar nos próximos 12 meses em conteúdo, ativação e narrativa para suas audiências. É exatamente isso que esse documento mapeia.
+        </p>
+        <div class="tgt-block">
+          <div class="tgt-logo">TGT</div>
+          <div class="tgt-text">
+            <small>Strategy MKT</small>
+            <strong>A agência além do marketing</strong>
+          </div>
+        </div>
+      </div>
+
+      <div class="foot-col">
+        <h6>Documento</h6>
+        <p>Mapa de oportunidades de ativação em social media para a família de marcas De Marchi, baseado nas 4 macrotendências da pesquisa Menus do Futuro 4 da Unilever Food Solutions.</p>
+        <p style="margin-top:16px"><strong style="color:#fff">Versão 1.0</strong><br>Maio · 2026</p>
+      </div>
+
+      <div class="foot-col">
+        <h6>Crédito da pesquisa</h6>
+        <p>Toda a base de tendências, estatísticas, dados de geração Z, técnicas e ingredientes em ascensão referenciados neste documento foram extraídos do estudo</p>
+        <p style="margin-top:12px"><strong style="color:var(--dm-yellow-vivid)">"Menus do Futuro 4 — O manual para acelerar o seu restaurante"</strong></p>
+        <p style="margin-top:8px;font-size:12px;opacity:.6">Publicado pela Unilever Food Solutions Brasil. Conteúdos originais por Dino Bonačić, Anna Cafolla, Rhys Thomas, Ryan Cahill e o time de chefs UFS Brasil — Thaís Gimenez, Igor Mochizuki, Vitor Tsuru, Giovanni Aracri, Michael Yamashita, Luiz Felipe Barria, Ivan Rocha, Victor Corazza e Carolina Rossoni.</p>
+      </div>
+    </div>
+
+    <div class="credit">
+      <p><strong>De Marchi × TGT</strong> · Parceria Estratégica · 2026</p>
+      <span class="credit-tag">📄 Documento confidencial · Uso interno</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ============ MODAL EVIDÊNCIA ============ -->
+<div class="modal-overlay" id="evidenceModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-card">
+    <div class="modal-header">
+      <div class="modal-tag" id="modalTrend">Tendência</div>
+      <h3 class="modal-title" id="modalTitle">Título da ação</h3>
+      <p class="modal-subtitle" id="modalSubtitle">Subtítulo</p>
+      <button class="modal-close" data-close aria-label="Fechar">×</button>
+    </div>
+    <div class="modal-body">
+      <div class="evidence-quote">
+        <p id="modalQuote">Citação direta da pesquisa.</p>
+        <cite id="modalSource">— Menus do Futuro 4 · Unilever Food Solutions</cite>
+      </div>
+      <div class="modal-section">
+        <h4>Por que essa ação?</h4>
+        <p id="modalWhy">Lógica estratégica.</p>
+      </div>
+      <div class="modal-section">
+        <h4>Como vira ação na De Marchi</h4>
+        <div id="modalConnect">Aplicação prática.</div>
+      </div>
+    </div>
+    <div class="modal-footer-bar">
+      <span>Fonte: <strong>Menus do Futuro 4 · Unilever Food Solutions Brasil</strong></span>
+      <span class="page-ref" id="modalPage">pp. 00</span>
+    </div>
+  </div>
+</div>
+
+<script>
+/* ============================================================
+   BASE DE EVIDÊNCIAS — cada chave conecta com data-evidence
+   Citações são extratos diretos da pesquisa Menus do Futuro 4.
+   ============================================================ */
+const EVIDENCE = {
+
+  /* ============ TENDÊNCIA 01 — COMIDA DE RUA MODERNA ============ */
+  'bowl-rua': {
+    trend: 'Tendência 01 · Comida de Rua Moderna',
+    title: 'Bowl de rua, energia de atleta',
+    subtitle: 'Açaí Sport · Reels com street food + cultura urbana de treino',
+    page: 'pp. 6–10',
+    quote: 'O preço acessível atrai os consumidores mais jovens para o universo da culinária premium dentro da Comida de Rua Moderna. Em meio à pressão econômica desta geração e ao aperto nos orçamentos, eles buscam luxo acessível: "comida de verdade" que os conecte com o mundo ao redor, e que seja saudável e sustentável.',
+    source: '— Menus do Futuro 4, p. 6',
+    why: 'A pesquisa identifica que a Geração Z está construindo a comida de rua moderna em volta de <strong>luxo acessível, saudabilidade e conexão com o mundo</strong>. O Açaí Sport já nasce com esse DNA — produto premium em formato prático, com forte associação a esporte e bem-estar. Estar visualmente "na rua" (e não no freezer do supermercado) reposiciona a marca dentro da estética cultural mais valiosa para o público 18–34.',
+    connect: '<ul><li>Reels semanais com food trucks e pop-ups montando Açaí Sport</li><li>Cobertura de eventos urbanos (skate, bike, corrida) com a marca presente como fuel pós-treino</li><li>Convertendo a praticidade do produto em narrativa de "comida de rua sofisticada"</li></ul>'
+  },
+
+  'polenta-coreana': {
+    trend: 'Tendência 01 · Comida de Rua Moderna',
+    title: 'Polenta De Marchi como base coreana',
+    subtitle: 'Linha Food Service Mandioca & Polenta em aplicação fusion',
+    page: 'pp. 7–8',
+    quote: 'Combinações globais ousadas sem perder autenticidade — incorpore receitas tradicionais de culinárias grega, filipina e do Oriente Médio, permanecendo fiel às suas origens. […] Gochujang (pasta de pimenta coreana), Crispy de Cebola, Ube, Sal Defumado, Hot Honey, Raças de Porco Tradicionais.',
+    source: '— Menus do Futuro 4, pp. 7–8',
+    why: 'A pesquisa lista <strong>gochujang entre os ingredientes-estrela em maior ascensão</strong> e prevê que culinárias coreanas e do Oriente Médio dominarão a comunicação visual em 2026. Posicionar a linha Food Service Mandioca & Polenta como base para essas aplicações dá ao chef-operador (público B2B) uma razão técnica e moderna para colocar o produto De Marchi no cardápio.',
+    connect: '<ul><li>Receita-conceito "Polenta de gochujang" com chef parceiro</li><li>Carrossel LinkedIn explicando como substituir bolo de arroz coreano (tteokbokki) por polenta De Marchi</li><li>Demonstra versatilidade premium da linha para o profissional</li></ul>'
+  },
+
+  'pdq-bao': {
+    trend: 'Tendência 01 · Comida de Rua Moderna',
+    title: 'Pão de Queijo no estilo bao',
+    subtitle: 'PdQ De Marchi reinventado como street food global',
+    page: 'p. 7',
+    quote: 'Clássicos de rua reinventados com precisão artesanal — pegue ícones globais da comida de rua, como bao, burgers e rolinho primavera, e eleve com proteínas premium, condimentos artesanais e apresentação refinada.',
+    source: '— Menus do Futuro 4, p. 7',
+    why: 'A pesquisa é explícita: <strong>"pegue ícones globais da comida de rua, como bao… e eleve"</strong>. O PdQ De Marchi é exatamente um ícone brasileiro que pode receber o tratamento bao (formato aberto, recheio premium). Isso transforma um produto de café da manhã em snack viral capaz de competir com hamburguerias autorais — público que hoje não consome PdQ industrializado.',
+    connect: '<ul><li>Vídeo TikTok vertical: PdQ De Marchi aberto e recheado com pernil + kimchi + hot honey</li><li>Pega 3 ingredientes-trend mapeados pela pesquisa (bao, kimchi, hot honey) ao mesmo tempo</li><li>Conteúdo replicável: cada mês um novo recheio inspirado em comida de rua global</li></ul>'
+  },
+
+  'bites-espetinho': {
+    trend: 'Tendência 01 · Comida de Rua Moderna',
+    title: 'Bites no espetinho',
+    subtitle: 'Bites De Marchi em técnica de "espetáculo" para Food Service',
+    page: 'pp. 7–8',
+    quote: 'Técnica como espetáculo em todos os pontos de serviço — cozinhas abertas exibindo métodos clássicos da comida de rua, como wok hei, assados no espeto e grelhados no espetinho.',
+    source: '— Menus do Futuro 4, p. 7',
+    why: 'A pesquisa coloca <strong>assados no espeto e grelhados no espetinho</strong> entre as técnicas que mais crescem em 2026. Para o operador B2B, o Bites De Marchi (que hoje é vendido como aperitivo) ganha um novo formato de apresentação que se conecta com a tendência de "técnica como espetáculo" — entrega rápida, visualmente atrativa e modular para diferentes pratos.',
+    connect: '<ul><li>Conteúdo LinkedIn + IG Stories mostrando aplicações em espeto</li><li>Material de venda para representantes apresentarem em redes de bar/restaurante</li><li>Posiciona Bites como ingrediente "moderno" e não apenas convenience</li></ul>'
+  },
+
+  /* ============ TENDÊNCIA 02 — COZINHA SEM FRONTEIRAS ============ */
+  'polpas-global': {
+    trend: 'Tendência 02 · Cozinha Sem Fronteiras',
+    title: 'Polpas do Brasil, técnicas do mundo',
+    subtitle: 'Polpas De Marchi como matéria-prima global B2B',
+    page: 'pp. 23–24',
+    quote: 'Sabores que nascem da terra e ganham o mundo — Receitas criativas com alma local, da marinada ao za\'atar às sobremesas com toque de ube. […] Sabores asiáticos continuam em alta, mas seu alcance se expande para regiões diversas, como Andina até Argelina.',
+    source: '— Menus do Futuro 4, pp. 23–24',
+    why: 'A pesquisa identifica que <strong>culinárias Andinas e Argelinas estão em ascensão</strong> e que a Cozinha Sem Fronteiras de 2026 será sobre "ingredientes locais ganhando o mundo". A De Marchi tem um portfólio de polpas tropicais (cupuaçu, graviola, açaí, manga, cajá) que é matéria-prima brasileira premium — perfeita para chefs autorais que querem fazer fusion sem perder a alma local.',
+    connect: '<ul><li>Série mensal de receitas: uma polpa De Marchi por culinária internacional</li><li>Drink andino com polpa de cupuaçu · sobremesa argelina com polpa de manga · sauce sichuan com polpa de jabuticaba</li><li>Educativo para chef B2B e inspirador para consumidor B2C</li></ul>'
+  },
+
+  'acai-matcha': {
+    trend: 'Tendência 02 · Cozinha Sem Fronteiras',
+    title: 'Açaí + Matcha · O bowl global',
+    subtitle: 'Açaí Sport em estética visual de tendência',
+    page: 'pp. 23–24',
+    quote: 'Um crescente interesse pelo matcha (chá verde em pó) ou chá hojicha […]. Toum, Ube, Shito, Za\'atar, Hot Honey, Matcha — ingredientes que dominam essa tendência.',
+    source: '— Menus do Futuro 4, pp. 23–24',
+    why: 'A pesquisa coloca <strong>matcha e hojicha entre os ingredientes em ascensão</strong> mais relevantes de 2026 dentro da Cozinha Sem Fronteiras. O Açaí Sport, com seu roxo intenso característico, já é um produto altamente "instagramável". Combiná-lo visualmente com matcha cria o tipo de imagem dupla-cor que a pesquisa identifica como atraente para o público Gen Z.',
+    connect: '<ul><li>Reels estético com pouca/nenhuma fala, foco em texturas e cor</li><li>Açaí Sport como base + matcha como camada superior + pistache como topping</li><li>Posiciona a marca dentro da estética wellness global, não só do mercado de açaí brasileiro</li></ul>'
+  },
+
+  'drinks-mundo': {
+    trend: 'Tendência 02 · Cozinha Sem Fronteiras',
+    title: 'Drinks do mundo com fruta brasileira',
+    subtitle: 'Frutas Congeladas De Marchi para mixologia autoral',
+    page: 'p. 24',
+    quote: 'Sem fronteiras, mas cheio de identidade — Não é um caldeirão indiferenciado, e sim um mosaico onde cada ingrediente preserva seu sabor e sua história.',
+    source: '— Menus do Futuro 4, p. 24',
+    why: 'A pesquisa é clara: <strong>fusion virou mosaico</strong>. Cada ingrediente precisa preservar identidade. Frutas brasileiras congeladas (cupuaçu, jabuticaba, jambo, taperebá) são justamente ingredientes com identidade fortíssima e baixa escala de uso em mixologia internacional — o gancho perfeito para um chef-bartender autoral diferenciar seu cardápio.',
+    connect: '<ul><li>Carrossel Pinterest + IG com 5 drinks autorais reinterpretando clássicos globais</li><li>Margarita de cupuaçu, mojito de jabuticaba, sour de jambo, negroni de taperebá</li><li>Atinge bartender autoral, food blogger e consumidor que valoriza diferenciação</li></ul>'
+  },
+
+  'mandioca-passaporte': {
+    trend: 'Tendência 02 · Cozinha Sem Fronteiras',
+    title: 'Mandioca como ingrediente-passaporte',
+    subtitle: 'Linha Food Service Mandioca & Polenta para chef global',
+    page: 'pp. 24, 35',
+    quote: 'Tradição virou trend — ingredientes nativos e grãos tradicionais são vistos como itens premium, um lugar de orgulho em menus modernos. A técnica é o passaporte.',
+    source: '— Menus do Futuro 4, pp. 24, 35',
+    why: 'A pesquisa coloca a <strong>técnica como passaporte global</strong> e os ingredientes nativos como itens premium em menus modernos. A mandioca, ingrediente nativo brasileiro, é hoje uma aposta autoral em restaurantes do mundo (de Lima a Lisboa). A linha Food Service De Marchi entrega esse ingrediente pronto para o chef internacional — um diferencial competitivo claro.',
+    connect: '<ul><li>Artigos LinkedIn em PT+EN com chefs aplicando Mandioca De Marchi em pratos do Oriente Médio, Andinos, Filipinos</li><li>Conteúdo de exportação: posiciona a De Marchi como fornecedor global</li><li>Cria autoridade técnica no canal B2B premium</li></ul>'
+  },
+
+  /* ============ TENDÊNCIA 03 — RAÍZES CULINÁRIAS ============ */
+  'mini-doc': {
+    trend: 'Tendência 03 · Raízes Culinárias',
+    title: 'De 1930 ao prato do chef',
+    subtitle: 'Mini-doc institucional sobre as raízes De Marchi',
+    page: 'pp. 34, 63–64',
+    quote: 'Consumidores da Geração Z estão cada vez mais atraídos por ingredientes e pratos com história, como ensopados antigos e receitas que contam histórias de lugares, pessoas e tempos. […] A arte de contar histórias na gastronomia é profundamente pessoal. Apresentar um prato é como se expor no salão.',
+    source: '— Menus do Futuro 4, pp. 34 e 64 (Brandon Collins)',
+    why: 'A pesquisa estabelece que a Geração Z busca <strong>"lugar, pessoa e tempo"</strong> nos alimentos que consome. A De Marchi tem exatamente isso, em escala: <strong>quase 100 anos de família, imigração italiana, plantio em Jundiaí, expansão para Pará</strong>. É um patrimônio narrativo que poucas marcas de alimento têm. Não usar isso em conteúdo é deixar valor na mesa.',
+    connect: '<ul><li>Série em capítulos (2–4 min) cobrindo cada década: 1930 chegada · 1960 CEASA · 1980 indústria · 2008 lojas FLV · 2014 Top Açaí PA</li><li>Distribuição cross-canal: LinkedIn (institucional), IG (cortes Reels), YouTube (versão completa)</li><li>Material reaproveitável por anos em onboarding, vendas, RH e branding</li></ul>'
+  },
+
+  'top-acai-para': {
+    trend: 'Tendência 03 · Raízes Culinárias',
+    title: 'A fruta que veio do Pará',
+    subtitle: 'Top Açaí Amazônia · narrativa de procedência',
+    page: 'pp. 34–35',
+    quote: 'Restaurantes são os locais ideais para as Raízes Culinárias, onde chefs se expressam com autenticidade e apoio a fornecedores locais. Fique atento às tendências crescentes de forrageamento, pratos de uma panela só e ao uso crescente de kunafa, espinheira, ingredientes profundamente conectados às culturas e comunidades locais.',
+    source: '— Menus do Futuro 4, p. 34',
+    why: 'A pesquisa identifica <strong>procedência, fornecedores locais e conexão com comunidade</strong> como motores da tendência Raízes em 2026. A unidade fabril Top Açaí em PA dá à De Marchi acesso direto a uma narrativa de origem que concorrentes industriais não conseguem replicar — ribeirinhos parceiros, manejo, Amazônia. Esse conteúdo blinda a marca contra acusação de "açaí industrial sem alma".',
+    connect: '<ul><li>Mini-doc filmado in loco no Pará com ribeirinhos, manejo, da colheita ao freezer</li><li>Bastidor industrial mostrando que escala não significa perda de raiz</li><li>Conteúdo defensivo + ofensivo: blinda marca e diferencia contra concorrentes</li></ul>'
+  },
+
+  'pdq-interior': {
+    trend: 'Tendência 03 · Raízes Culinárias',
+    title: 'O queijo que sai do interior',
+    subtitle: 'Pão de Queijo De Marchi · cadeia de produtores',
+    page: 'pp. 34–35, 65',
+    quote: 'Chefs são contadores de histórias — a Geração Z reinterpreta o que aprendeu com as avós. Culinária é identidade. […] Os clientes querem saber o que estão comendo, por que ela faz bem e como se encaixa no seu estilo de vida.',
+    source: '— Menus do Futuro 4, pp. 35 e 65',
+    why: 'A pesquisa diz claramente que <strong>o cliente quer saber o que está comendo</strong> e que culinária virou identidade. O Pão de Queijo é um produto-identidade brasileiro, mas raramente recebe narrativa de origem em comunicação de marca industrial. Conectá-lo aos produtores de leite e queijo do interior dá ao PdQ De Marchi uma autenticidade que a categoria toda hoje não comunica.',
+    connect: '<ul><li>Stories em série visitando 1 produtor parceiro por episódio</li><li>Reels curtos no formato "Conheça quem faz o queijo do seu PdQ"</li><li>Diferenciação total dentro da categoria de PdQ congelado (que comunica só praticidade)</li></ul>'
+  },
+
+  'concentrado-safra': {
+    trend: 'Tendência 03 · Raízes Culinárias',
+    title: 'O concentrado que respeita a safra',
+    subtitle: 'Sucos Concentrados De Marchi · narrativa técnica',
+    page: 'pp. 36–37',
+    quote: 'Ingredientes locais, coleta direta da natureza e foco na procedência com benefícios funcionais. […] Os operadores estão ficando mais inteligentes — há um foco crescente em extrair valor de ingredientes com um custo-benefício mais interessante.',
+    source: '— Menus do Futuro 4, pp. 36–37',
+    why: 'A pesquisa estabelece que o <strong>operador B2B premium quer narrativa de procedência + custo-benefício</strong>. Os concentrados De Marchi capturam o pico de safra da fruta, com rastreabilidade — isso é exatamente o argumento que o chef autoral precisa ouvir, mas que é raramente comunicado em LinkedIn ou material de venda do segmento.',
+    connect: '<ul><li>Artigos LinkedIn técnicos com calendário de safra fruta-a-fruta</li><li>Conteúdo que serve simultaneamente como autoridade de marca e material de vendas</li><li>Aproxima a categoria "industrial" da pauta de "respeito ao ingrediente"</li></ul>'
+  },
+
+  /* ============ TENDÊNCIA 04 — GASTRONOMIA PERSONALIZADA ============ */
+  'filtro-bowl': {
+    trend: 'Tendência 04 · Gastronomia Personalizada',
+    title: 'Filtro AR "Monte o seu bowl"',
+    subtitle: 'Açaí Sport · personalização lúdica no Instagram',
+    page: 'pp. 45–46, 55',
+    quote: 'A montagem personalizada de pratos vira protagonista — opções modulares que permitem ao cliente escolher proteínas, molhos e acompanhamentos. […] A Geração Z gosta de participar ativamente do que come. Eles querem escolhas. Ter um elemento interativo no prato também é importante. Um pequeno momento "instagramável".',
+    source: '— Menus do Futuro 4, pp. 46 e 55 (Joanne Limoanco-Gendrano)',
+    why: 'A pesquisa identifica que a <strong>Geração Z exige interatividade e o momento "instagramável"</strong> como parte da experiência de comer. Um filtro AR converte essa exigência em tecnologia leve: o consumidor monta seu bowl Açaí Sport, vê o resultado virtualmente e compartilha. Cada interação gera impressão orgânica + dados sobre preferências reais do público.',
+    connect: '<ul><li>Filtro Instagram com base Açaí Sport + 12 toppings selecionáveis (Dr. Nuts, polpas, frutas congeladas, granolas)</li><li>Resultado vira sticker compartilhável + opção de "Pedir agora" via link no e-commerce</li><li>Dados de uso orientam quais sabores/combinações lançar como produto físico</li></ul>'
+  },
+
+  'ilha-flv': {
+    trend: 'Tendência 04 · Gastronomia Personalizada',
+    title: 'Ilha "Bowl em 3 passos" no FLV',
+    subtitle: 'Adm. FLV · ativação física em supermercado',
+    page: 'pp. 46, 61',
+    quote: 'Estações de ingredientes como espetáculo e ferramentas de eficiência — preparo à vista do cliente: esculturas ao vivo, finalização de molhos e empratamento. […] A personalização ganha força quando é clara e acessível. Em vez de esconder as opções extras, coloque-as em destaque.',
+    source: '— Menus do Futuro 4, pp. 46 e 61',
+    why: 'A pesquisa coloca <strong>"estações de ingredientes como espetáculo"</strong> entre os principais formatos da Gastronomia Personalizada. A De Marchi opera fisicamente os setores FLV de supermercados parceiros — ou seja, já tem o canal e o ponto de contato com o shopper. Transformar uma ilha do FLV em estação de bowl montável conecta a tendência com a operação real e gera UGC com a marca aparecendo.',
+    connect: '<ul><li>Piloto em 3 supermercados-âncora administrados pela De Marchi</li><li>Ilha com 3 colunas: base (fruta fresca/açaí) · adição (frutas congeladas) · topping (granola/nuts)</li><li>QR code no ponto incentiva foto + tag no IG → UGC retorna para @demarchi e @acai.sport</li></ul>'
+  },
+
+  'kit-smoothie': {
+    trend: 'Tendência 04 · Gastronomia Personalizada',
+    title: 'Kit personalizável de smoothie',
+    subtitle: 'Polpas De Marchi com curadoria do público',
+    page: 'pp. 46, 59',
+    quote: 'Rotação de sabores baseada em dados — Dados de PDV (ponto de venda), avaliações online e insights de programas de fidelidade para ajustes de menu mais rápidos e baseados em evidências. […] Usar dados sobre os clientes (preferências, hábitos, visitas anteriores) permite aos chefs oferecer variações sutis e pratos personalizados.',
+    source: '— Menus do Futuro 4, pp. 46 e 59 (Thaís Gimenez)',
+    why: 'A pesquisa estabelece que <strong>"rotação de sabores baseada em dados"</strong> é uma das aplicações mais promissoras da personalização. Para Polpas De Marchi, isso significa que o público pode votar em quais combinações entram no portfólio sazonal — feedback direto + sensação de cocriação + redução do risco de lançar SKUs que não vão girar.',
+    connect: '<ul><li>Enquete trimestral no IG Stories: "Qual o próximo trio de polpas?"</li><li>Lançamento limitado do trio mais votado com selo "Escolhido por vocês"</li><li>Aumenta engajamento orgânico + reduz risco de SKU + gera narrativa de comunidade</li></ul>'
+  },
+
+  'cinco-tecnicas': {
+    trend: 'Tendência 04 · Gastronomia Personalizada',
+    title: 'Um ingrediente, 5 técnicas',
+    subtitle: 'Mandioca De Marchi · educação técnica para Food Service',
+    page: 'p. 50',
+    quote: 'As técnicas de cocção são outra forma de permitir personalização. Um peito de frango pode ser frito, assado ou grelhado, tudo usando o mesmo equipamento. […] A variação de técnica adiciona uma sensação de escolha e melhora a experiência gastronômica, enquanto mantém o preparo prático e eficiente para a cozinha.',
+    source: '— Menus do Futuro 4, p. 50 (Brandon Collins)',
+    why: 'A pesquisa explica que <strong>variar a técnica sobre um mesmo ingrediente</strong> é a forma mais barata e eficiente de oferecer personalização ao cliente. Para o operador B2B preocupado com margem, esse argumento é ouro: ele compra um SKU só (Mandioca De Marchi) e oferece 5 entregas diferentes no menu. Conteúdo que serve simultaneamente como material de venda e educação técnica.',
+    connect: '<ul><li>Carrossel LinkedIn + IG: "1 mandioca De Marchi, 5 pratos no seu cardápio"</li><li>Frita · grelhada · assada · em purê · em chips — cada técnica gera um prato distinto</li><li>Reduz objeção de compra e justifica ticket maior por SKU</li></ul>'
+  },
+
+  /* ============ CADERNO DE 12 PAUTAS ============ */
+  'raiz-italiana': {
+    trend: 'Tendência 03 · Raízes Culinárias',
+    title: '1942 — A semente',
+    subtitle: 'Capítulo de abertura da série institucional',
+    page: 'pp. 34, 63–65',
+    quote: 'Ao olhar além do prato, os consumidores estão interessados pelas histórias que inspiraram suas refeições favoritas. […] Pratos que carregam uma identidade local ressoam profundamente, porque as comunidades querem celebrar suas próprias histórias.',
+    source: '— Menus do Futuro 4, pp. 63 e 65 (Joanne Limoanco-Gendrano)',
+    why: 'A pesquisa estabelece que <strong>a narrativa do alimento é tão importante quanto o alimento</strong>. A De Marchi começa em 1942 com Giuseppe De Marchi, imigrante italiano em Jundiaí. É um arco fundador autêntico, datado, com fotos de arquivo possíveis. Esse é o tipo de história que a Geração Z procura ativamente e que nenhuma marca de alimento concorrente da De Marchi tem disponível.',
+    connect: '<ul><li>Episódio piloto de 2–3 min em formato cinematográfico (cores quentes, narração em voz off, foto histórica + reconstituição)</li><li>Reels de 30s para IG + versão longa para YouTube + adaptação para LinkedIn institucional</li><li>Abre a série "Raízes De Marchi" que pode rodar por todo o ano</li></ul>'
+  },
+
+  'popup-corrida': {
+    trend: 'Tendência 01 · Comida de Rua Moderna',
+    title: 'Pop-up Açaí Sport em corrida urbana',
+    subtitle: 'Ativação presencial gerando UGC orgânico',
+    page: 'pp. 9–10',
+    quote: 'Vendedores de rua estão reinventando suas receitas clássicas ao incorporar ingredientes gourmet, técnicas modernas de cocção e fusões culturais. […] Eventos temáticos pop-up — realizar eventos temporários que celebrem diferentes tipos de pratos do mundo permitem abraçar a variedade como essência da Comida de Rua.',
+    source: '— Menus do Futuro 4, pp. 9–10',
+    why: 'A pesquisa lista <strong>eventos pop-up</strong> como a primeira recomendação prática para marcas que querem entrar na onda da Comida de Rua Moderna. Para Açaí Sport, corridas urbanas são o ambiente perfeito: público-alvo concentrado, momento de necessidade real (pós-prova), conteúdo natural (atletas felizes), e baixíssimo custo de produção comparado à mídia paga equivalente.',
+    connect: '<ul><li>Tenda Açaí Sport pós-prova nas principais corridas urbanas de SP, RJ, BH, POA</li><li>3 criadores de fitness e/ou running por evento documentando como UGC</li><li>Resultado: estoque de imagens reais + provas sociais + ativação física × digital integradas</li></ul>'
+  },
+
+  'polenta-5-destinos': {
+    trend: 'Tendência 02 · Cozinha Sem Fronteiras',
+    title: 'Polenta · 5 destinos',
+    subtitle: 'Carrossel mensal com chefs aplicando a Mandioca & Polenta',
+    page: 'pp. 23–24',
+    quote: 'O ano à frente se constrói sobre a diversidade de sabores globais, combinando cozinhas de uma forma que seja respeitosa, refinada e criativa, mas também permita que os chefs exibam suas habilidades e identidade cultural em cada prato.',
+    source: '— Menus do Futuro 4, p. 23',
+    why: 'A pesquisa quer ver o <strong>chef exibindo identidade cultural e técnica</strong>. Trazer chefs convidados de origens diferentes (peruano, libanês, coreano, filipino, brasileiro) aplicando o mesmo ingrediente (Mandioca & Polenta De Marchi) faz exatamente isso — e ainda mostra a versatilidade técnica do produto industrial. Educa o B2B e gera autoridade para a linha Food Service.',
+    connect: '<ul><li>1 carrossel por mês com 1 chef parceiro de uma cultura diferente</li><li>Receita + storytelling do prato + posicionamento da Mandioca & Polenta como base universal</li><li>Cria autoridade contínua no LinkedIn ao longo de 5 meses sem repetir formato</li></ul>'
+  },
+
+  'bowl-builder': {
+    trend: 'Tendência 04 · Gastronomia Personalizada',
+    title: 'Filtro AR Bowl Builder',
+    subtitle: 'Ferramenta lúdica de personalização para Açaí Sport',
+    page: 'pp. 45–46',
+    quote: 'O formato acessível oferece aos clientes exatamente o que desejam: sensação de escolha em um mundo que muitas vezes parece excessivo. Eles querem comida que se adapte um pouco às suas necessidades. […] Esses momentos de controle fazem a experiência de comer parecer empoderadora e divertida.',
+    source: '— Menus do Futuro 4, p. 45',
+    why: 'A pesquisa enquadra a personalização como uma <strong>"sensação empoderadora"</strong> que a Geração Z procura. Um filtro AR de bowl entrega essa sensação em segundos, sem custo de produção alimentar, e gera dados de preferência reais. É a aplicação mais barata e escalável dessa tendência identificada na pesquisa.',
+    connect: '<ul><li>Desenvolvimento do filtro com efeito Meta Spark (Instagram)</li><li>Lançamento com 5 criadores fitness/wellness ativando organicamente</li><li>Métrica: impressões orgânicas + tempo de uso + cliques no link para e-commerce</li></ul>'
+  },
+
+  'cor-vende': {
+    trend: 'Tendência 02 · Cozinha Sem Fronteiras',
+    title: 'Cor que vende — Açaí + ube + matcha',
+    subtitle: 'Reel ASMR com a paleta global de 2026',
+    page: 'pp. 24, 60',
+    quote: 'Cor intensa e marcante é uma das maneiras mais fáceis de criar um prato que pareça moderno e compartilhável. Incorporar ingredientes em alta como ube (com seu tom roxo intenso), pistache (um verde fresco e suave) ou hot honey (de brilho âmbar) aumentam o impacto visual do prato.',
+    source: '— Menus do Futuro 4, p. 60',
+    why: 'A pesquisa elenca diretamente <strong>cor intensa como a tática mais fácil para um prato moderno e compartilhável</strong>. O Açaí Sport tem cor própria (roxo intenso) que casa com a paleta apontada como tendência. Um Reel ASMR que explora essas três cores (roxo Açaí, roxo ube, verde matcha) é literalmente a recomendação da pesquisa aplicada.',
+    connect: '<ul><li>Reels de 15–20s, sem voz, alta resolução, foco em texturas e cores</li><li>Recorrência mensal explorando paletas diferentes (todas mapeadas na pesquisa)</li><li>Material altamente "salvável" — alta retenção e altos saves</li></ul>'
+  },
+
+  'flv-bastidor': {
+    trend: 'Conteúdo de negócio · B2B',
+    title: 'Bastidor do hortifruti',
+    subtitle: 'Adm. FLV · narrativa operacional para B2B',
+    page: 'pp. 37–39',
+    quote: 'Por trás dos pratos impecavelmente finalizados e dos ambientes pensados para o Instagram, existe uma realidade pouco glamourosa: bares e restaurantes costumam operar com margens de lucro extremamente estreitas. […] A lucratividade é fruto do domínio dos dados do restaurante.',
+    source: '— Menus do Futuro 4, pp. 37 e 39',
+    why: 'A pesquisa dedica um capítulo inteiro a <strong>lucratividade, margem e dados operacionais</strong>. Esse é exatamente o argumento que a Adm. FLV da De Marchi entrega: gestão profissional do hortifruti = menos perda + maior margem para o supermercado. Conteúdo no LinkedIn que conecta essa pauta com a operação real gera autoridade no nicho B2B.',
+    connect: '<ul><li>Mini-doc seguindo a operação Adm. FLV antes do amanhecer em supermercado parceiro</li><li>Dados reais de redução de perda × supermercados sem gestão profissional</li><li>Conteúdo premiável no LinkedIn — alto perfil de gerente de compras</li></ul>'
+  },
+
+  'pao-coreano': {
+    trend: 'Tendência 01 · Comida de Rua Moderna',
+    title: 'PdQ recheado de kimchi',
+    subtitle: 'Pão de Queijo De Marchi cruzando culturas',
+    page: 'pp. 7–8, 30–31',
+    quote: 'Ingredientes-estrela em menus criados para as redes sociais — elementos impactantes e cheios de sabor, como ube, sal defumado, molho hot honey e raças de porco tradicionais, que garantem apelo imediato no Instagram e TikTok.',
+    source: '— Menus do Futuro 4, pp. 7–8 (receita de Pastel de Kimchi com Queijo · pp. 30–31)',
+    why: 'A pesquisa traz a <strong>receita oficial UFS de Pastel de Kimchi com Queijo</strong> (pp. 30–31) como exemplo de fusion validada. Adaptar essa mesma ponte cultural para o Pão de Queijo De Marchi é uma jogada simétrica: pega um ícone brasileiro e o cruza com um ingrediente coreano em ascensão. Garante apelo imediato Gen Z.',
+    connect: '<ul><li>Vídeo TikTok vertical com receita executada por chef parceiro</li><li>Pacote de variações mensais: PdQ + kimchi · PdQ + hot honey · PdQ + \'nduja · PdQ + ube</li><li>Repensa o PdQ como ingrediente-base, não produto pronto</li></ul>'
+  },
+
+  'safra-ponta': {
+    trend: 'Tendência 03 · Raízes Culinárias',
+    title: 'Calendário de polpas por safra',
+    subtitle: 'Educativo cruzando técnica e procedência',
+    page: 'pp. 34–36',
+    quote: 'A era dos temperos autorais — mix de temperos feitos na casa e kits de temperos da Indonésia. Temperos artesanais e com identidade local. […] Tradição virou trend — ingredientes nativos e grãos tradicionais são vistos como itens premium.',
+    source: '— Menus do Futuro 4, p. 35',
+    why: 'A pesquisa identifica <strong>"ingredientes nativos como itens premium"</strong> como motor da tendência Raízes. Um conteúdo mensal mostrando qual fruta brasileira está no pico de safra (e qual polpa De Marchi captura esse pico) entrega: educação, autoridade técnica e diferencial competitivo contra polpas importadas/concentrados internacionais.',
+    connect: '<ul><li>Carrossel mensal estilo "almanaque" da safra brasileira</li><li>Útil para chef, nutricionista, consumidor consciente</li><li>Material de venda B2B + conteúdo de marca B2C com o mesmo investimento</li></ul>'
+  },
+
+  'treino-bowl': {
+    trend: 'Tendência 04 · Gastronomia Personalizada',
+    title: '10 atletas, 10 fórmulas de bowl',
+    subtitle: 'UGC com seeding orgânico via comunidade fitness',
+    page: 'pp. 45, 54–55',
+    quote: 'A Geração Z gosta de participar ativamente do que come. Eles querem escolhas: qual molho acompanha o prato, qual acompanhamento ou carboidrato, até pequenos detalhes como extras para batatas fritas. Ter um elemento interativo no prato também é importante.',
+    source: '— Menus do Futuro 4, pp. 54–55 (Joanne Limoanco-Gendrano)',
+    why: 'A pesquisa estabelece que a Gen Z quer <strong>participar ativamente do que come</strong>. Convidar 10 atletas amadores reais (surf, corrida, escalada, ciclismo, etc) para mostrar sua fórmula pessoal de bowl Açaí Sport entrega: prova social, diversidade de uso, conteúdo nativo do criador (mais autêntico que ad pago) e 10 ângulos diferentes do mesmo produto.',
+    connect: '<ul><li>Seeding com 10 microinfluenciadores de esporte (10K–80K seguidores)</li><li>Briefing simples: cada um mostra seu bowl Açaí Sport pré ou pós-treino</li><li>Repostagem no @acai.sport criando galeria viva da comunidade</li></ul>'
+  },
+
+  'linha-tempo': {
+    trend: 'Tendência 03 · Raízes Culinárias',
+    title: 'Linha do tempo De 1930 ao freezer',
+    subtitle: 'Carrossel longo + LinkedIn institucional',
+    page: 'pp. 34–35',
+    quote: 'O apelo está em provar algo real. […] Em uma era de instabilidade política, econômica e climática, há uma busca crescente por alimentos super locais, resilientes e sustentáveis.',
+    source: '— Menus do Futuro 4, p. 34',
+    why: 'A pesquisa identifica que <strong>"algo real e resiliente"</strong> é o que o consumidor procura em 2026. Uma linha do tempo visual mostrando as 6 décadas da De Marchi — plantio → CEASA → indústria → distribuição → lojas FLV → Top Açaí PA — é a prova material disso. É um carrossel premiável para LinkedIn e conta de história autêntica para IG.',
+    connect: '<ul><li>Carrossel longo (10–15 slides) com design hardcover, fotografia de arquivo, dados</li><li>Distribuição em LinkedIn institucional + IG + adaptação para Reels com narração</li><li>Material de uso permanente — usado em apresentações comerciais, RH, B2B</li></ul>'
+  },
+
+  'chef-casa': {
+    trend: 'Tendência 03 · Raízes Culinárias',
+    title: 'Lives com chefs UFS',
+    subtitle: 'Parceria estratégica com a base de chefs Unilever',
+    page: 'pp. 3–4',
+    quote: 'Colaborações: [a pesquisa lista nomes como] Thaís Gimenez (Chef Executiva UFS Brasil), Igor Mochizuki, Vitor Tsuru, Giovanni Aracri, Michael Yamashita, Luiz Felipe Barria, Ivan Rocha, Victor Corazza, Carolina Rossoni.',
+    source: '— Menus do Futuro 4, pp. 3–4',
+    why: 'A pesquisa Unilever vem assinada por <strong>9 chefs UFS de altíssimo perfil</strong> no Brasil. Esses chefs são embaixadores naturais das tendências e já têm o conteúdo conceitual pronto. Aproximar-se deles via lives e parcerias gera autoridade emprestada para a De Marchi e mostra que a marca está atenta ao que define a vanguarda do food service.',
+    connect: '<ul><li>1 live mensal no IG @demarchi com 1 chef UFS aplicando produtos De Marchi</li><li>Chef chega com o conteúdo conceitual (das tendências) + De Marchi entrega o ingrediente</li><li>Conteúdo cortado em Reels, carrosséis e artigos LinkedIn — alta reutilização</li></ul>'
+  },
+
+  'acai-ribeira': {
+    trend: 'Tendência 03 · Raízes Culinárias',
+    title: 'Top Açaí na ribeira',
+    subtitle: 'Mini-doc de procedência amazônica',
+    page: 'pp. 34, 36, 65',
+    quote: 'Ingredientes locais, coleta direta da natureza e foco na procedência com benefícios funcionais. […] Quando os chefs se aprofundam no conhecimento de temperaturas, amidos e texturas, eles criam pratos com consistência e alma. Autenticidade, aliada à técnica, garante que a história não seja apenas contada — mas sentida em cada mordida.',
+    source: '— Menus do Futuro 4, pp. 36 e 65 (Kenneth Cacho)',
+    why: 'A pesquisa elenca <strong>"coleta direta da natureza" e "autenticidade aliada à técnica"</strong> como pilares da tendência Raízes. A unidade Top Açaí no Pará entrega exatamente isso: ribeirinhos parceiros + manejo + tecnologia industrial responsável. Um mini-doc filmado in loco gera o tipo de conteúdo de procedência que nenhum competidor industrial conseguiu produzir até hoje.',
+    connect: '<ul><li>Mini-doc 4–6 minutos filmado no Pará</li><li>Personagens: ribeirinhos parceiros, manejadores, operadores da fábrica</li><li>Veiculação: YouTube (versão longa) + LinkedIn (versão profissional) + Reels (cortes virais)</li><li>Reforça posicionamento de procedência da De Marchi por anos</li></ul>'
+  }
+};
+
+/* ============ MODAL CONTROLLER ============ */
+(function(){
+  const modal = document.getElementById('evidenceModal');
+  const tagEl = document.getElementById('modalTrend');
+  const titleEl = document.getElementById('modalTitle');
+  const subtitleEl = document.getElementById('modalSubtitle');
+  const quoteEl = document.getElementById('modalQuote');
+  const sourceEl = document.getElementById('modalSource');
+  const whyEl = document.getElementById('modalWhy');
+  const connectEl = document.getElementById('modalConnect');
+  const pageEl = document.getElementById('modalPage');
+
+  function openModal(key){
+    const data = EVIDENCE[key];
+    if(!data){
+      console.warn('Sem evidência para:', key);
+      return;
+    }
+    tagEl.textContent = data.trend;
+    titleEl.textContent = data.title;
+    subtitleEl.textContent = data.subtitle;
+    quoteEl.textContent = data.quote;
+    sourceEl.textContent = data.source;
+    whyEl.innerHTML = data.why;
+    connectEl.innerHTML = data.connect;
+    pageEl.textContent = data.page;
+    modal.classList.add('open');
+    document.body.classList.add('modal-open');
+    modal.querySelector('.modal-body').scrollTop = 0;
+  }
+  function closeModal(){
+    modal.classList.remove('open');
+    document.body.classList.remove('modal-open');
+  }
+
+  document.querySelectorAll('[data-evidence]').forEach(btn=>{
+    btn.addEventListener('click', e=>{
+      e.preventDefault();
+      openModal(btn.getAttribute('data-evidence'));
+    });
+  });
+
+  modal.querySelectorAll('[data-close]').forEach(el=>{
+    el.addEventListener('click', closeModal);
+  });
+
+  document.addEventListener('keydown', e=>{
+    if(e.key === 'Escape' && modal.classList.contains('open')) closeModal();
+  });
+})();
+</script>
+
+</body>
+</html>
